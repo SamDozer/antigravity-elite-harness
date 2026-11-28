@@ -6,7 +6,7 @@
 [![Verification](https://img.shields.io/badge/Verification-100%25%20Passing-brightgreen.svg)](#-runtime-verification--eval-scores)
 [![Context Budget](https://img.shields.io/badge/Core%20Rule-%3C1k%20Tokens-success.svg)](rules/global-core.md)
 
-A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **26 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, and **computational biology**.
+A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **27 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, and **computational biology**.
 
 ---
 
@@ -19,12 +19,12 @@ cd antigravity-elite-harness
 
 # 2. Install desired domain profile (full, frontend, or bio)
 # Linux / macOS:
-./install.sh --profile=frontend    # Core (9) + Frontend/Electron (8)
-./install.sh --profile=full        # Core (9) + Frontend/Electron (8) + Comp-Bio (9)
+./install.sh --profile=frontend    # Core (10) + Frontend/Electron (8)
+./install.sh --profile=full        # Core (10) + Frontend/Electron (8) + Comp-Bio (9)
 
 # Windows PowerShell:
 .\install.ps1 -Profile frontend    # Core + Frontend/Electron only
-.\install.ps1 -Profile full        # Everything (all 26 skills)
+.\install.ps1 -Profile full        # Everything (all 27 skills)
 
 # 3. Verify installation (schema audits, BOM/portability gates, and 7 runtime suites)
 npm run verify
@@ -109,11 +109,11 @@ Eliminates unplanned modifications and hallucinations by presenting clear trade-
 
 ---
 
-## 🗂️ 26 Modular Skills Inventory (4-Layer Progressive Disclosure)
+## 🗂️ 27 Modular Skills Inventory (4-Layer Progressive Disclosure)
 
 Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & ≤ 15 KB), deterministic CLI scripts (`scripts/`), domain cheat sheets (`references/`), and production starter templates (`assets/`).
 
-### Core Agent Engineering, Discovery & Scraping (9 Skills — Included in All Profiles)
+### Core Agent Engineering, Discovery & Scraping (10 Skills — Included in All Profiles)
 
 | Skill | Explicit Trigger Boundary | Included Tools / Assets |
 | :--- | :--- | :--- |
@@ -126,6 +126,7 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`cli-anything`** | **Use:** Turning any GUI/desktop app into an agent-native Python CLI or discovering CLI-Hub tools.<br/>**Do NOT use:** Building standalone web UIs or Electron renderers from scratch. | `validate_harness.py`, `repl_skin.py`, `skill_generator.py` |
 | **`find-skills`** | **Use:** Discovering and installing skills via `npx skills`, `skills.sh`, and `agenticskills.io`.<br/>**Do NOT use:** Auditing suspicious skill code (`skill-audit`) or authoring new skills. | `check_skill_source.py`, `skills_ecosystem.md` |
 | **`scrapling`** | **Use:** Default web scraping, JS rendering, adaptive parsing, and spiders (`--ai-targeted`).<br/>**Do NOT use:** Authenticated visual UI flows (`browser` subagent) or bypassing CAPTCHAs. | `check_scrapling.py`, `examples/` |
+| **`i-have-adhd`** | **Use:** Shaping responses for an ADHD reader (`/i-have-adhd`: action-first, numbered steps, explicit time estimates, zero fluff).<br/>**Do NOT use:** After `"stop adhd mode"` / `"normal mode"` or when narrative prose is explicitly requested. | `check_adhd_output.py`, `response_template.md` |
 
 ### Frontend, Electron Desktop & Browser QA (8 Skills — `--profile=frontend` / `full`)
 
@@ -192,6 +193,7 @@ This harness synthesizes foundational principles from the broader AI engineering
 * **[Vercel Skills (`vercel-labs/skills`)](https://github.com/vercel-labs/skills)** — `find-skills` discovery protocol for `npx skills`, `skills.sh`, and `agenticskills.io`.
 * **[Scrapling (`D4Vinci/Scrapling`)](https://github.com/D4Vinci/Scrapling)** — Adaptive web scraping, `--ai-targeted` prompt-injection filtering, stealth/JS fetchers, and concurrent spiders.
 * **[My AI Coding Workflow (`vaibhav-space/my-ai-coding-workflow`)](https://github.com/vaibhav-space/my-ai-coding-workflow)** — Diff-sized lifecycle routing (`Spike`/`Bounded`/`Architectural`), fresh-context `Critical Plan Review`, untracked/post-compaction diff audit rules, interactive HTML plan template, and worktree-aware `pre-commit` hook.
+* **[i-have-adhd (`ayghri/i-have-adhd`)](https://github.com/ayghri/i-have-adhd)** — Persistent ADHD-friendly output shaping (`/i-have-adhd`), pre-send linter, and action-first response templates.
 
 ---
 
