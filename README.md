@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/SamDozer/antigravity-elite-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/SamDozer/antigravity-elite-harness/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.5.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
+[![Release](https://img.shields.io/badge/Release-v1.6.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
 [![Verification](https://img.shields.io/badge/Verification-100%25%20Passing-brightgreen.svg)](#-runtime-verification--eval-scores)
 [![Context Budget](https://img.shields.io/badge/Core%20Rule-%3C1k%20Tokens-success.svg)](rules/global-core.md)
 
-A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **27 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, and **computational biology**.
+A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **32 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, **UI/UX design intelligence**, and **computational biology**.
 
 ---
 
@@ -19,12 +19,12 @@ cd antigravity-elite-harness
 
 # 2. Install desired domain profile (full, frontend, or bio)
 # Linux / macOS:
-./install.sh --profile=frontend    # Core (10) + Frontend/Electron (8)
-./install.sh --profile=full        # Core (10) + Frontend/Electron (8) + Comp-Bio (9)
+./install.sh --profile=frontend    # Core (13) + Frontend/Electron (9)
+./install.sh --profile=full        # Core (13) + Frontend/Electron (9) + Comp-Bio (10)
 
 # Windows PowerShell:
 .\install.ps1 -Profile frontend    # Core + Frontend/Electron only
-.\install.ps1 -Profile full        # Everything (all 27 skills)
+.\install.ps1 -Profile full        # Everything (all 32 skills)
 
 # 3. Verify installation (schema audits, BOM/portability gates, and 7 runtime suites)
 npm run verify
@@ -109,11 +109,11 @@ Eliminates unplanned modifications and hallucinations by presenting clear trade-
 
 ---
 
-## 🗂️ 27 Modular Skills Inventory (4-Layer Progressive Disclosure)
+## 🗂️ 32 Modular Skills Inventory (4-Layer Progressive Disclosure)
 
 Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & ≤ 15 KB), deterministic CLI scripts (`scripts/`), domain cheat sheets (`references/`), and production starter templates (`assets/`).
 
-### Core Agent Engineering, Discovery & Scraping (10 Skills — Included in All Profiles)
+### Core Agent Engineering, Discovery, Docs & Study (13 Skills — Included in All Profiles)
 
 | Skill | Explicit Trigger Boundary | Included Tools / Assets |
 | :--- | :--- | :--- |
@@ -127,8 +127,11 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`find-skills`** | **Use:** Discovering and installing skills via `npx skills`, `skills.sh`, and `agenticskills.io`.<br/>**Do NOT use:** Auditing suspicious skill code (`skill-audit`) or authoring new skills. | `check_skill_source.py`, `skills_ecosystem.md` |
 | **`scrapling`** | **Use:** Default web scraping, JS rendering, adaptive parsing, and spiders (`--ai-targeted`).<br/>**Do NOT use:** Authenticated visual UI flows (`browser` subagent) or bypassing CAPTCHAs. | `check_scrapling.py`, `examples/` |
 | **`i-have-adhd`** | **Use:** Shaping responses for an ADHD reader (`/i-have-adhd`: action-first, numbered steps, explicit time estimates, zero fluff).<br/>**Do NOT use:** After `"stop adhd mode"` / `"normal mode"` or when narrative prose is explicitly requested. | `check_adhd_output.py`, `response_template.md` |
+| **`documentation-writer`** | **Use:** Authoring Tutorials, How-tos, References, and Explanations (Diátaxis).<br/>**Do NOT use:** Inline code comments only or UI components. | `check_diataxis_doc.py`, `howto.template.md` |
+| **`anki`** | **Use:** Creating atomic spaced-repetition flashcards via AnkiConnect.<br/>**Do NOT use:** Full exam study guides or general code docs. | `create_card.py`, `list_cards.py` |
+| **`exam-study-guide-predictor`** | **Use:** Turning course slides, transcripts, and past papers into exam guides.<br/>**Do NOT use:** Cheating during live exams or general software engineering. | `extract_emphasis.py`, `enhance_scan.py`, `anki_import.py` |
 
-### Frontend, Electron Desktop & Browser QA (8 Skills — `--profile=frontend` / `full`)
+### Frontend, Electron Desktop & Browser QA (9 Skills — `--profile=frontend` / `full`)
 
 | Skill | Explicit Trigger Boundary | Included Tools / Assets |
 | :--- | :--- | :--- |
@@ -140,8 +143,9 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`electron-development`** | **Use:** Electron desktop apps, preload IPC, `.exe` packaging.<br/>**Do NOT use:** Web-only apps, mobile apps, or backend APIs. | `audit_electron_security.py`, `preload.template.ts` |
 | **`ghost-qa`** | **Use:** Multi-viewport Playwright QA (`375px`/`768px`/`1440px`).<br/>**Do NOT use:** Unauthorized third-party production sites. | `check_responsive_css.py`, 8-trap matrix |
 | **`tailwind-design-system`** | **Use:** Tailwind token architecture, CVA variants, dark mode.<br/>**Do NOT use:** Non-Tailwind native apps or backend services. | `audit_tailwind_tokens.py`, `tokens.tailwind.css` |
+| **`ui-ux-pro-max`** | **Use:** Searchable UI/UX intelligence (80 styles, 194 palettes, 74 font pairings, 141 UX rules).<br/>**Do NOT use:** Pure backend logic or non-visual CLI scripts. | `search.py`, 80+ design CSVs |
 
-### Computational Biology & Scientific Reasoning (9 Skills — `--profile=bio` / `full`)
+### Computational Biology & Scientific Reasoning (10 Skills — `--profile=bio` / `full`)
 
 | Skill | Explicit Trigger Boundary | Included Tools / Assets |
 | :--- | :--- | :--- |
@@ -154,6 +158,7 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`biopython`** | **Use:** `Bio.SeqIO`, `AlignIO`, NCBI Entrez, FASTA/GenBank QC.<br/>**Do NOT use:** Single-cell AnnData clustering or non-bio code. | `seq_stats.py` (N50 & GC% calculator) |
 | **`scanpy`** | **Use:** Single-cell RNA-seq (`scRNA-seq`) on `.h5ad` AnnData.<br/>**Do NOT use:** Bulk RNA-seq without single-cell barcodes. | `qc_analysis.py`, `analysis_template.py` |
 | **`falsify`** | **Use:** Scientific hypothesis falsification & Bayesian Brier scoring.<br/>**Do NOT use:** Trivial single-lookup facts or boilerplate edits. | `score_ledger.py`, `thinking-ledger.md` |
+| **`nature-figure`** | **Use:** Submission-ready multi-panel scientific figures in Python/R & graphical abstracts.<br/>**Do NOT use:** Interactive web dashboards or data cleaning pipelines. | `audit_svg_schematic.py`, chart atlas |
 
 ---
 
@@ -165,7 +170,7 @@ We test our harness with the same rigor we expect from agent-generated code.
 | :--- | :--- | :---: | :---: | :---: |
 | **`scripts/validate.js`** | Manifest schema, rule budgets, BOM-free JSONs, portability, supply chain | 100% | **17/17 Passed** | ✅ Pass |
 | **`tests/run-audit.cjs`** | Memory bank, Beads DAG, AST security, trace analyzer, all domain CLIs | 100% | **7/7 Suites Passed** | ✅ Pass |
-| **`scripts/validate_skills.py`** | 4-layer structure, lines ≤ 350, negative trigger bounds | 100% | **26/26 Skills Passed** | ✅ Pass |
+| **`scripts/validate_skills.py`** | 4-layer structure, lines ≤ 350, negative trigger bounds | 100% | **32/32 Skills Passed** | ✅ Pass |
 | **Golden Prompt Evals** | Negative trigger non-firing, TDD compliance, secret denial | ≥ 95% | **100% Pass Rate** | ✅ Pass |
 
 ---

@@ -1,8 +1,8 @@
 {
   "project": "antigravity-elite-harness",
-  "timestamp": "2026-11-26T18:08:03.475Z",
-  "total_nodes": 250,
-  "total_edges": 68,
+  "timestamp": "2026-12-05T01:24:47.777Z",
+  "total_nodes": 496,
+  "total_edges": 80,
   "communities": [
     "Quality & CI/CD",
     "Observability & Rules",
@@ -18,11 +18,11 @@
   "god_nodes": [
     {
       "id": "tests/run-audit.cjs",
-      "degree": 30
+      "degree": 36
     },
     {
       "id": "scripts/validate_skills.py",
-      "degree": 26
+      "degree": 32
     },
     {
       "id": "tasks/beads-tracker.cjs",
@@ -1791,6 +1791,1728 @@
       "community": "Skills: Core",
       "path": "skills/core/architect-planner/references/critical_plan_review.md",
       "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/.gitignore",
+      "label": ".gitignore",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/.gitignore",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/agents/openai.yaml",
+      "label": "openai.yaml",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/agents/openai.yaml",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-01-bar-charts.png",
+      "label": "atlas-01-bar-charts.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-01-bar-charts.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-02-line-trends.png",
+      "label": "atlas-02-line-trends.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-02-line-trends.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-03-heatmaps.png",
+      "label": "atlas-03-heatmaps.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-03-heatmaps.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-04-scatter-bubble.png",
+      "label": "atlas-04-scatter-bubble.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-04-scatter-bubble.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-05-radar-polar.png",
+      "label": "atlas-05-radar-polar.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-05-radar-polar.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-06-distributions.png",
+      "label": "atlas-06-distributions.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-06-distributions.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-07-forest-interval.png",
+      "label": "atlas-07-forest-interval.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-07-forest-interval.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-08-area-stacked.png",
+      "label": "atlas-08-area-stacked.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-08-area-stacked.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-09-image-plates.png",
+      "label": "atlas-09-image-plates.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-09-image-plates.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-10-network-matrix.png",
+      "label": "atlas-10-network-matrix.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/chart-atlas/atlas-10-network-matrix.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/Dispersion_motivation.png",
+      "label": "Dispersion_motivation.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/Dispersion_motivation.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/Dispersion_observation.png",
+      "label": "Dispersion_observation.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/Dispersion_observation.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/Dispersion_observation_distillation.png",
+      "label": "Dispersion_observation_distillation.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/Dispersion_observation_distillation.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_contrastive.png",
+      "label": "ImmunoStruct_contrastive.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_contrastive.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_results_CEDAR.png",
+      "label": "ImmunoStruct_results_CEDAR.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_results_CEDAR.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_results_IEDB.png",
+      "label": "ImmunoStruct_results_IEDB.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_results_IEDB.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_schematic.png",
+      "label": "ImmunoStruct_schematic.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/ImmunoStruct_schematic.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/assets/RNAGenScape_schematic.png",
+      "label": "RNAGenScape_schematic.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/assets/RNAGenScape_schematic.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/brute_force.png",
+      "label": "brute_force.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/brute_force.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/correctness_by_category.png",
+      "label": "correctness_by_category.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/correctness_by_category.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/correctness_by_subcategory.png",
+      "label": "correctness_by_subcategory.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/correctness_by_subcategory.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/rewriting.png",
+      "label": "rewriting.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/rewriting.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/selfcorrection_math.png",
+      "label": "selfcorrection_math.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/figures/selfcorrection_math.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_brute_force.py",
+      "label": "plot_brute_force.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_brute_force.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_correctness_by_category.py",
+      "label": "plot_correctness_by_category.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_correctness_by_category.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_correctness_by_subcategory.py",
+      "label": "plot_correctness_by_subcategory.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_correctness_by_subcategory.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_rewriting.py",
+      "label": "plot_rewriting.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_rewriting.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_selfcorrection_math.py",
+      "label": "plot_selfcorrection_math.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_brainteaser/plot_selfcorrection_math.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/ablation.png",
+      "label": "ablation.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/ablation.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/comparison.png",
+      "label": "comparison.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/comparison.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/comparison_human.png",
+      "label": "comparison_human.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/comparison_human.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/comparison_worm.png",
+      "label": "comparison_worm.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/figures/comparison_worm.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/plot_ablation.py",
+      "label": "plot_ablation.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/plot_ablation.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/plot_comparison.py",
+      "label": "plot_comparison.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/plot_comparison.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/plot_comparison_cross_species.py",
+      "label": "plot_comparison_cross_species.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_CellSpliceNet/plot_comparison_cross_species.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/diffusion_swiss_roll.py",
+      "label": "diffusion_swiss_roll.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/diffusion_swiss_roll.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/diffusion_swiss_roll.png",
+      "label": "diffusion_swiss_roll.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/diffusion_swiss_roll.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_GeneRegulatory.pdf",
+      "label": "fig2_comparison_GeneRegulatory.pdf",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_GeneRegulatory.pdf",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_GeneRegulatory.png",
+      "label": "fig2_comparison_GeneRegulatory.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_GeneRegulatory.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_Trajectory.pdf",
+      "label": "fig2_comparison_Trajectory.pdf",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_Trajectory.pdf",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_Trajectory.png",
+      "label": "fig2_comparison_Trajectory.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/fig2_comparison_Trajectory.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/figX_comparison_Ablation.pdf",
+      "label": "figX_comparison_Ablation.pdf",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/figX_comparison_Ablation.pdf",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/figX_comparison_Ablation.png",
+      "label": "figX_comparison_Ablation.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/figures/figX_comparison_Ablation.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/plot_comparison_Ablation.py",
+      "label": "plot_comparison_Ablation.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/plot_comparison_Ablation.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/plot_comparison_GeneRegulatory.py",
+      "label": "plot_comparison_GeneRegulatory.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/plot_comparison_GeneRegulatory.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/plot_comparison_Trajectory.py",
+      "label": "plot_comparison_Trajectory.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Cflows/plot_comparison_Trajectory.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/figures/idea.png",
+      "label": "idea.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/figures/idea.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/figures/illustration.png",
+      "label": "illustration.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/figures/illustration.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/plot_idea.py",
+      "label": "plot_idea.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/plot_idea.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/plot_illustration.py",
+      "label": "plot_illustration.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_Dispersion/plot_illustration.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_FPGM/figures/freq_prior.png",
+      "label": "freq_prior.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_FPGM/figures/freq_prior.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_FPGM/plot_freq_prior.py",
+      "label": "plot_freq_prior.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_FPGM/plot_freq_prior.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_ablation_Cancer.png",
+      "label": "bars_ablation_Cancer.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_ablation_Cancer.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_ablation_IEDB.png",
+      "label": "bars_ablation_IEDB.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_ablation_IEDB.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_comparison_Cancer.png",
+      "label": "bars_comparison_Cancer.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_comparison_Cancer.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_comparison_IEDB.png",
+      "label": "bars_comparison_IEDB.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/figures/bars_comparison_IEDB.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/plot_bars.py",
+      "label": "plot_bars.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/plot_bars.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/raw_data.py",
+      "label": "raw_data.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ImmunoStruct/raw_data.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/figures/composition_heatmap.png",
+      "label": "composition_heatmap.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/figures/composition_heatmap.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/figures/trend_by_month.png",
+      "label": "trend_by_month.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/figures/trend_by_month.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/plot_composition.py",
+      "label": "plot_composition.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/plot_composition.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/plot_trend.py",
+      "label": "plot_trend.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_ophthal_review/plot_trend.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/manifold.png",
+      "label": "manifold.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/manifold.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/manifold_holes.png",
+      "label": "manifold_holes.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/manifold_holes.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/results_comparison_optimization.png",
+      "label": "results_comparison_optimization.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/results_comparison_optimization.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/results_comparison_speed.png",
+      "label": "results_comparison_speed.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/results_comparison_speed.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/results_sweep.png",
+      "label": "results_sweep.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/figures/results_sweep.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_comparison.py",
+      "label": "plot_comparison.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_comparison.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_hole_manifold.py",
+      "label": "plot_hole_manifold.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_hole_manifold.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_manifold.py",
+      "label": "plot_manifold.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_manifold.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_sweep.py",
+      "label": "plot_sweep.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_RNAGenScape/plot_sweep.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/ablation_curves.png",
+      "label": "ablation_curves.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/ablation_curves.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/comparison_posttraining.png",
+      "label": "comparison_posttraining.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/comparison_posttraining.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/comparison_radar.png",
+      "label": "comparison_radar.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/comparison_radar.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/concept.png",
+      "label": "concept.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/figures/concept.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_ablation.py",
+      "label": "plot_ablation.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_ablation.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_comparison_radar.py",
+      "label": "plot_comparison_radar.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_comparison_radar.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_concept.py",
+      "label": "plot_concept.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_concept.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_posttraining.py",
+      "label": "plot_posttraining.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/figure_VIGIL/plot_posttraining.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/figures4papers/THIRD_PARTY_NOTICES.md",
+      "label": "THIRD_PARTY_NOTICES.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/figures4papers/THIRD_PARTY_NOTICES.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/gallery/fig1-material-mechanism-rich.png",
+      "label": "fig1-material-mechanism-rich.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/gallery/fig1-material-mechanism-rich.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/gallery/fig2-spatial-imaging-rich.png",
+      "label": "fig2-spatial-imaging-rich.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/gallery/fig2-spatial-imaging-rich.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/gallery/fig3-in-vivo-efficacy-rich.png",
+      "label": "fig3-in-vivo-efficacy-rich.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/gallery/fig3-in-vivo-efficacy-rich.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/gallery/fig4-single-cell-systems-rich.png",
+      "label": "fig4-single-cell-systems-rich.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/gallery/fig4-single-cell-systems-rich.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/assets/gallery/fig5-validation-perturbation-rich.png",
+      "label": "fig5-validation-perturbation-rich.png",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/assets/gallery/fig5-validation-perturbation-rich.png",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/evals/evals.json",
+      "label": "evals.json",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/evals/evals.json",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/manifest.yaml",
+      "label": "manifest.yaml",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/manifest.yaml",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/README.md",
+      "label": "README.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/README.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/README_EN.md",
+      "label": "README_EN.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/README_EN.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/ai-graphical-abstract-workflow.md",
+      "label": "ai-graphical-abstract-workflow.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/ai-graphical-abstract-workflow.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/api.md",
+      "label": "api.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/api.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/asset-adaptation.md",
+      "label": "asset-adaptation.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/asset-adaptation.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/backend-selection.md",
+      "label": "backend-selection.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/backend-selection.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/chart-types.md",
+      "label": "chart-types.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/chart-types.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/common-patterns.md",
+      "label": "common-patterns.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/common-patterns.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/demos.md",
+      "label": "demos.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/demos.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/design-theory.md",
+      "label": "design-theory.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/design-theory.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/figure-contract.md",
+      "label": "figure-contract.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/figure-contract.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/figure-legend-conventions.md",
+      "label": "figure-legend-conventions.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/figure-legend-conventions.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/multipanel-evidence-architecture.md",
+      "label": "multipanel-evidence-architecture.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/multipanel-evidence-architecture.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/nature-2026-observations.md",
+      "label": "nature-2026-observations.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/nature-2026-observations.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/nature-article-requirements.md",
+      "label": "nature-article-requirements.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/nature-article-requirements.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/openrouter-image-generation.md",
+      "label": "openrouter-image-generation.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/openrouter-image-generation.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/qa-contract.md",
+      "label": "qa-contract.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/qa-contract.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/r-template-index.md",
+      "label": "r-template-index.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/r-template-index.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/r-workflow.md",
+      "label": "r-workflow.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/r-workflow.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/template-catalog.md",
+      "label": "template-catalog.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/template-catalog.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/tutorials.md",
+      "label": "tutorials.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/tutorials.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/vector-schematic-style-rules.md",
+      "label": "vector-schematic-style-rules.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/vector-schematic-style-rules.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/references/vector-schematic-workflow.md",
+      "label": "vector-schematic-workflow.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/references/vector-schematic-workflow.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/requirements.txt",
+      "label": "requirements.txt",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/requirements.txt",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/audit_figure_collisions.py",
+      "label": "audit_figure_collisions.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/audit_figure_collisions.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/audit_panel_alignment.py",
+      "label": "audit_panel_alignment.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/audit_panel_alignment.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/audit_pdf_text.py",
+      "label": "audit_pdf_text.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/audit_pdf_text.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/audit_svg_schematic.py",
+      "label": "audit_svg_schematic.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/audit_svg_schematic.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/figure_safety.py",
+      "label": "figure_safety.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/figure_safety.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/generate_openrouter_schematic.py",
+      "label": "generate_openrouter_schematic.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/generate_openrouter_schematic.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/nature_figure_backend.py",
+      "label": "nature_figure_backend.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/nature_figure_backend.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/panel_alignment.R",
+      "label": "panel_alignment.R",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/panel_alignment.R",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/plot_templates.py",
+      "label": "plot_templates.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/plot_templates.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/scripts/validate_figure.py",
+      "label": "validate_figure.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/scripts/validate_figure.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/SKILL.md",
+      "size": 15
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/static/core/contract.md",
+      "label": "contract.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/static/core/contract.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/static/core/stance.md",
+      "label": "stance.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/static/core/stance.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/static/fragments/backend/python.md",
+      "label": "python.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/static/fragments/backend/python.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/static/fragments/backend/r.md",
+      "label": "r.md",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/static/fragments/backend/r.md",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/tests/test_figure_safety.py",
+      "label": "test_figure_safety.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/tests/test_figure_safety.py",
+      "size": 10
+    },
+    {
+      "id": "skills/comp-bio/nature-figure/tests/test_schematic_url_safety.py",
+      "label": "test_schematic_url_safety.py",
+      "community": "Skills: CompBio",
+      "path": "skills/comp-bio/nature-figure/tests/test_schematic_url_safety.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/assets/card.template.json",
+      "label": "card.template.json",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/assets/card.template.json",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/README.md",
+      "label": "README.md",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/README.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/references/card_quality_rules.md",
+      "label": "card_quality_rules.md",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/references/card_quality_rules.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/scripts/anki_connect.py",
+      "label": "anki_connect.py",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/scripts/anki_connect.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/scripts/create_card.py",
+      "label": "create_card.py",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/scripts/create_card.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/scripts/list_cards.py",
+      "label": "list_cards.py",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/scripts/list_cards.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/anki/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Core",
+      "path": "skills/core/anki/SKILL.md",
+      "size": 15
+    },
+    {
+      "id": "skills/core/documentation-writer/assets/howto.template.md",
+      "label": "howto.template.md",
+      "community": "Skills: Core",
+      "path": "skills/core/documentation-writer/assets/howto.template.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/documentation-writer/references/diataxis_quadrants.md",
+      "label": "diataxis_quadrants.md",
+      "community": "Skills: Core",
+      "path": "skills/core/documentation-writer/references/diataxis_quadrants.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/documentation-writer/scripts/check_diataxis_doc.py",
+      "label": "check_diataxis_doc.py",
+      "community": "Skills: Core",
+      "path": "skills/core/documentation-writer/scripts/check_diataxis_doc.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/documentation-writer/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Core",
+      "path": "skills/core/documentation-writer/SKILL.md",
+      "size": 15
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/assets/guide-template.html",
+      "label": "guide-template.html",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/assets/guide-template.html",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/output-format.md",
+      "label": "output-format.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/output-format.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/prediction-and-analysis.md",
+      "label": "prediction-and-analysis.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/prediction-and-analysis.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/reading-images.md",
+      "label": "reading-images.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/reading-images.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/solving-layer.md",
+      "label": "solving-layer.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/solving-layer.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/spaced-repetition.md",
+      "label": "spaced-repetition.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/spaced-repetition.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/study-guide-design.md",
+      "label": "study-guide-design.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/study-guide-design.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/references/workflow_details.md",
+      "label": "workflow_details.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/references/workflow_details.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/scripts/anki_import.py",
+      "label": "anki_import.py",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/scripts/anki_import.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/scripts/enhance_scan.py",
+      "label": "enhance_scan.py",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/scripts/enhance_scan.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/scripts/extract_emphasis.py",
+      "label": "extract_emphasis.py",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/scripts/extract_emphasis.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/scripts/slide_images.py",
+      "label": "slide_images.py",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/scripts/slide_images.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/exam-study-guide-predictor/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Core",
+      "path": "skills/core/exam-study-guide-predictor/SKILL.md",
+      "size": 15
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/assets/design_system.template.json",
+      "label": "design_system.template.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/assets/design_system.template.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/app-interface.csv",
+      "label": "app-interface.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/app-interface.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/catalog-summary.json",
+      "label": "catalog-summary.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/catalog-summary.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/charts.csv",
+      "label": "charts.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/charts.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/colors.csv",
+      "label": "colors.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/colors.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/data-provenance.json",
+      "label": "data-provenance.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/data-provenance.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/google-font-licenses.json",
+      "label": "google-font-licenses.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/google-font-licenses.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/google-fonts.csv",
+      "label": "google-fonts.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/google-fonts.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/icons.csv",
+      "label": "icons.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/icons.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/landing.csv",
+      "label": "landing.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/landing.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/motion.csv",
+      "label": "motion.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/motion.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+      "label": "phosphor-icons-upstream.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/products.csv",
+      "label": "products.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/products.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/react-performance.csv",
+      "label": "react-performance.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/react-performance.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/angular.csv",
+      "label": "angular.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/angular.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/astro.csv",
+      "label": "astro.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/astro.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/avalonia.csv",
+      "label": "avalonia.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/avalonia.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/flutter.csv",
+      "label": "flutter.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/flutter.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+      "label": "html-tailwind.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/javafx.csv",
+      "label": "javafx.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/javafx.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+      "label": "jetpack-compose.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/laravel.csv",
+      "label": "laravel.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/laravel.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/nextjs.csv",
+      "label": "nextjs.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/nextjs.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+      "label": "nuxt-ui.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+      "label": "nuxtjs.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+      "label": "pyside6-qss.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/react-native.csv",
+      "label": "react-native.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/react-native.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/react.csv",
+      "label": "react.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/react.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/shadcn.csv",
+      "label": "shadcn.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/shadcn.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/svelte.csv",
+      "label": "svelte.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/svelte.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/swiftui.csv",
+      "label": "swiftui.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/swiftui.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/threejs.csv",
+      "label": "threejs.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/threejs.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/uno.csv",
+      "label": "uno.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/uno.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/uwp.csv",
+      "label": "uwp.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/uwp.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/vue.csv",
+      "label": "vue.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/vue.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/winui.csv",
+      "label": "winui.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/winui.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/stacks/wpf.csv",
+      "label": "wpf.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/stacks/wpf.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/styles.csv",
+      "label": "styles.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/styles.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/typography.csv",
+      "label": "typography.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/typography.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/ui-reasoning.csv",
+      "label": "ui-reasoning.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/ui-reasoning.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/data/ux-guidelines.csv",
+      "label": "ux-guidelines.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/data/ux-guidelines.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/references/extended_workflow.md",
+      "label": "extended_workflow.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/references/extended_workflow.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/references/pro-rules.md",
+      "label": "pro-rules.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/references/pro-rules.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/references/quick-reference.md",
+      "label": "quick-reference.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/references/quick-reference.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/core.py",
+      "label": "core.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/core.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/design_system.py",
+      "label": "design_system.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/design_system.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/preview.py",
+      "label": "preview.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/preview.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/reasoning_contract.py",
+      "label": "reasoning_contract.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/reasoning_contract.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/search.py",
+      "label": "search.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/search.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+      "label": "google-api.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+      "label": "google-catalog.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+      "label": "google-existing.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+      "label": "google-metadata.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+      "label": "google-overrides.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+      "label": "icons-curated.csv",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+      "label": "phosphor-core.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+      "label": "phosphor-package.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+      "label": "phosphor-react-exports.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+      "label": "phosphor-react-package.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+      "label": "relevance-baseline.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+      "label": "relevance-cases.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+      "label": "relevance-thresholds.json",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+      "label": "test_ambient_motion.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+      "label": "test_catalog_refresh.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+      "label": "test_catalog_summary_line_endings.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_core.py",
+      "label": "test_core.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_core.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+      "label": "test_core_data_quality.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+      "label": "test_data_contracts.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+      "label": "test_design_system_mode.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+      "label": "test_design_system_preview.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+      "label": "test_design_system_stack.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+      "label": "test_design_system_tokens.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+      "label": "test_form_error_handling.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+      "label": "test_ime_composition.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+      "label": "test_map_guidance.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+      "label": "test_map_product_types.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+      "label": "test_native_desktop_stack_freshness.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+      "label": "test_relevance_evaluator.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+      "label": "test_rtl_support.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+      "label": "test_skill_script_paths.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+      "label": "test_style_taxonomy.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+      "label": "test_text_layout_resilience.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+      "label": "test_web_stack_freshness.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/validate_data.py",
+      "label": "validate_data.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/validate_data.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/SKILL.md",
+      "size": 15
+    },
+    {
+      "id": "skills/core/i-have-adhd/assets/response_template.md",
+      "label": "response_template.md",
+      "community": "Skills: Core",
+      "path": "skills/core/i-have-adhd/assets/response_template.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/i-have-adhd/references/adhd_rules_reference.md",
+      "label": "adhd_rules_reference.md",
+      "community": "Skills: Core",
+      "path": "skills/core/i-have-adhd/references/adhd_rules_reference.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/i-have-adhd/scripts/check_adhd_output.py",
+      "label": "check_adhd_output.py",
+      "community": "Skills: Core",
+      "path": "skills/core/i-have-adhd/scripts/check_adhd_output.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/i-have-adhd/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Core",
+      "path": "skills/core/i-have-adhd/SKILL.md",
+      "size": 15
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/core.cpython-314.pyc",
+      "label": "core.cpython-314.pyc",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/core.cpython-314.pyc",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/design_system.cpython-314.pyc",
+      "label": "design_system.cpython-314.pyc",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/design_system.cpython-314.pyc",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/reasoning_contract.cpython-314.pyc",
+      "label": "reasoning_contract.cpython-314.pyc",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/reasoning_contract.cpython-314.pyc",
+      "size": 10
     }
   ],
   "edges": [
@@ -2132,6 +3854,66 @@
     {
       "source": "tests/run-audit.cjs",
       "target": "skills/core/scrapling/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/comp-bio/nature-figure/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/comp-bio/nature-figure/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/core/anki/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/core/anki/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/core/documentation-writer/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/core/documentation-writer/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/core/exam-study-guide-predictor/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/core/exam-study-guide-predictor/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/frontend/ui-ux-pro-max/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/frontend/ui-ux-pro-max/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/core/i-have-adhd/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/core/i-have-adhd/SKILL.md",
       "label": "audits"
     }
   ]

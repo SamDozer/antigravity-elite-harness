@@ -1,0 +1,15 @@
+{
+  "productType": "SaaS Dashboard",
+  "theme": "dark-first",
+  "palette": {
+    "bg": "#0b0f17",
+    "surface": "#121826",
+    "fg": "#f1f5f9",
+    "accent": "#3b82f6"
+  },
+  "typography": {
+    "heading": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  }
+}

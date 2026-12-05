@@ -1,0 +1,9 @@
+{
+  "deck": "7. computer science",
+  "front": "What does __slots__ do in Python?",
+  "back": "Restricts instance attributes to a fixed set, saving memory by skipping __dict__.",
+  "tags": [
+    "python",
+    "memory"
+  ]
+}

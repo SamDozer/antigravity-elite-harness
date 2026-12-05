@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.0] - 2026-12-05
+### Added
+- **5 Newly Installed Local Skills Upgraded to 4-Layer Architecture (31 Total Skills):**
+  - **Core (+3):** `anki` (`create_card.py`, `list_cards.py`), `documentation-writer` (`check_diataxis_doc.py` + Diátaxis templates), and `exam-study-guide-predictor` (`extract_emphasis.py`, `enhance_scan.py`, `anki_import.py`).
+  - **Frontend (+1):** `ui-ux-pro-max` (`search.py` + 80 styles, 194 palettes, 74 font pairings, 141 UX rules).
+  - **Comp-Bio (+1):** `nature-figure` (submission-ready Python/R manuscript figures, chart atlas, and SVG schematic auditing).
+- **Verification Coverage:** Added `check_diataxis_doc.py` and `ui-ux-pro-max/scripts/search.py` checks to `tests/run-audit.cjs` (31/31 skills passing 4-layer CI gates).
+
 ## [1.5.0] - 2026-11-26
 ### Added & Improved
 - **Diff-Sized Task Routing (`rules/global-core.md`):** Added `Spike`, `Bounded` (≤ 3 named files), and `Architectural` (> 3 files or unnamed files) routing gates.

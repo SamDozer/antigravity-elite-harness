@@ -240,6 +240,15 @@ runCheck('AAS Skills: Loop Fingerprint, Evidence Audit, Fault Schedule, Orchestr
   const scrapScript = path.join(repoRoot, 'skills', 'core', 'scrapling', 'scripts', 'check_scrapling.py');
   const scrapOut = execSync(`${pythonCmd} "${scrapScript}" --check-cmd "scrapling extract get https://example.com out.md --ai-targeted"`, { encoding: 'utf8' });
   if (!scrapOut.includes('[PASS]')) throw new Error(`check_scrapling.py failed: ${scrapOut}`);
+
+  // 7k. documentation-writer Diataxis validator & ui-ux-pro-max search
+  const docScript = path.join(repoRoot, 'skills', 'core', 'documentation-writer', 'scripts', 'check_diataxis_doc.py');
+  const docOut = execSync(`${pythonCmd} "${docScript}" --file "${path.join(repoRoot, 'README.md')}"`, { encoding: 'utf8' });
+  if (!docOut.includes('[PASS]')) throw new Error(`check_diataxis_doc.py failed: ${docOut}`);
+
+  const uixScript = path.join(repoRoot, 'skills', 'frontend', 'ui-ux-pro-max', 'scripts', 'search.py');
+  const uixOut = execSync(`${pythonCmd} "${uixScript}" "saas dashboard" --domain style`, { encoding: 'utf8' });
+  if (!uixOut || uixOut.trim().length < 20) throw new Error('ui-ux-pro-max search.py returned empty output');
 });
 
 console.log('\n====================================================');
