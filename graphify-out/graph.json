@@ -1,8 +1,8 @@
 {
   "project": "antigravity-elite-harness",
-  "timestamp": "2026-12-05T01:30:42.652Z",
-  "total_nodes": 523,
-  "total_edges": 82,
+  "timestamp": "2026-12-05T03:32:07.214Z",
+  "total_nodes": 549,
+  "total_edges": 84,
   "communities": [
     "Quality & CI/CD",
     "Observability & Rules",
@@ -18,11 +18,11 @@
   "god_nodes": [
     {
       "id": "tests/run-audit.cjs",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "scripts/validate_skills.py",
-      "degree": 33
+      "degree": 34
     },
     {
       "id": "tasks/beads-tracker.cjs",
@@ -3702,6 +3702,188 @@
       "community": "Skills: Core",
       "path": "skills/core/elephant-goldfish-model/SKILL.md",
       "size": 15
+    },
+    {
+      "id": "skills/frontend/antislop/assets/antislop_audit.template.md",
+      "label": "antislop_audit.template.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/assets/antislop_audit.template.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/assets/DESIGN.template.md",
+      "label": "DESIGN.template.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/assets/DESIGN.template.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/A11Y-PATTERNS.md",
+      "label": "A11Y-PATTERNS.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/A11Y-PATTERNS.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop-code.md",
+      "label": "antislop-code.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop-code.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop-copywriting.md",
+      "label": "antislop-copywriting.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop-copywriting.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop-human.md",
+      "label": "antislop-human.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop-human.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop-layoutmobile.md",
+      "label": "antislop-layoutmobile.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop-layoutmobile.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop-pixel.md",
+      "label": "antislop-pixel.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop-pixel.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop-ui.md",
+      "label": "antislop-ui.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop-ui.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/antislop.md",
+      "label": "antislop.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/antislop.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/CORE-WEB-VITALS.md",
+      "label": "CORE-WEB-VITALS.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/CORE-WEB-VITALS.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/WCAG.md",
+      "label": "WCAG.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/WCAG.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/references/WEB-BASELINE.md",
+      "label": "WEB-BASELINE.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/references/WEB-BASELINE.md",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/contrast-check.py",
+      "label": "contrast-check.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/contrast-check.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/contrast-mcp.py",
+      "label": "contrast-mcp.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/contrast-mcp.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/capture.py",
+      "label": "capture.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/capture.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/diff.py",
+      "label": "diff.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/diff.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/doctor.py",
+      "label": "doctor.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/doctor.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/freeze.py",
+      "label": "freeze.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/freeze.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/gate.py",
+      "label": "gate.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/gate.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/measure.py",
+      "label": "measure.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/measure.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/record.py",
+      "label": "record.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/record.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/render.py",
+      "label": "render.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/render.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/shots.py",
+      "label": "shots.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/shots.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/scripts/pixel/spec.py",
+      "label": "spec.py",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/scripts/pixel/spec.py",
+      "size": 10
+    },
+    {
+      "id": "skills/frontend/antislop/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Frontend",
+      "path": "skills/frontend/antislop/SKILL.md",
+      "size": 15
     }
   ],
   "edges": [
@@ -4113,6 +4295,16 @@
     {
       "source": "tests/run-audit.cjs",
       "target": "skills/core/elephant-goldfish-model/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/frontend/antislop/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/frontend/antislop/SKILL.md",
       "label": "audits"
     }
   ]

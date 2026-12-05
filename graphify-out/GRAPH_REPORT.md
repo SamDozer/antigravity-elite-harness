@@ -1,10 +1,10 @@
 # Knowledge Graph Architectural Report: Antigravity Elite Harness
 
-Generated at: 2026-12-05T01:30:42.652Z
+Generated at: 2026-12-05T03:32:07.214Z
 
 ## Executive Summary
-- **Total Graph Nodes:** 523
-- **Total Edges:** 82
+- **Total Graph Nodes:** 549
+- **Total Edges:** 84
 - **Detected Functional Communities:** 10
 
 ## Functional Communities
@@ -83,7 +83,7 @@ Generated at: 2026-12-05T01:30:42.652Z
 - `skills/core/diff-reviewer/scripts/__pycache__/review_diff.cpython-314.pyc`
 - *...and 132 more*
 
-### Skills: Frontend (128 components)
+### Skills: Frontend (154 components)
 - `skills/frontend/app-ui-system/assets/tokens.css`
 - `skills/frontend/app-ui-system/references/font-pairings.md`
 - `skills/frontend/app-ui-system/references/palettes.md`
@@ -92,11 +92,11 @@ Generated at: 2026-12-05T01:30:42.652Z
 - `skills/frontend/data-viz-ui/assets/colorblind_palettes.json`
 - `skills/frontend/data-viz-ui/references/dataviz_heuristics.md`
 - `skills/frontend/data-viz-ui/scripts/export_viz_helper.js`
-- *...and 120 more*
+- *...and 146 more*
 
 ## God Nodes / Central Architectural Hubs
-- **`tests/run-audit.cjs`** (Centrality Degree: 37)
-- **`scripts/validate_skills.py`** (Centrality Degree: 33)
+- **`tests/run-audit.cjs`** (Centrality Degree: 38)
+- **`scripts/validate_skills.py`** (Centrality Degree: 34)
 - **`tasks/beads-tracker.cjs`** (Centrality Degree: 4)
 - **`hooks/pre-tool-guard.cjs`** (Centrality Degree: 3)
 - **`memory/memory-bank.cjs`** (Centrality Degree: 3)

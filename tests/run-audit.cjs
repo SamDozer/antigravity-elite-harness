@@ -255,6 +255,11 @@ runCheck('AAS Skills: Loop Fingerprint, Evidence Audit, Fault Schedule, Orchestr
   const egmAsset = path.join(repoRoot, 'skills', 'core', 'elephant-goldfish-model', 'assets', 'concepts_brief.template.md');
   const egmOut = execSync(`${pythonCmd} "${egmScript}" --spec "${egmAsset}"`, { encoding: 'utf8' });
   if (!egmOut.includes('[PASS]')) throw new Error(`check_egm_spec.py failed: ${egmOut}`);
+
+  // 7m. antislop WCAG contrast check
+  const antiContrast = path.join(repoRoot, 'skills', 'frontend', 'antislop', 'scripts', 'contrast-check.py');
+  const antiOut = execSync(`${pythonCmd} "${antiContrast}" "#f1f5f9" "#0b0f17"`, { encoding: 'utf8' });
+  if (!antiOut.includes('PASS')) throw new Error(`contrast-check.py failed: ${antiOut}`);
 });
 
 console.log('\n====================================================');

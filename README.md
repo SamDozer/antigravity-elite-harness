@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/SamDozer/antigravity-elite-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/SamDozer/antigravity-elite-harness/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.7.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
+[![Release](https://img.shields.io/badge/Release-v1.8.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
 [![Verification](https://img.shields.io/badge/Verification-100%25%20Passing-brightgreen.svg)](#-runtime-verification--eval-scores)
 [![Context Budget](https://img.shields.io/badge/Core%20Rule-%3C1k%20Tokens-success.svg)](rules/global-core.md)
 
-A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **33 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, **UI/UX design intelligence**, and **computational biology**.
+A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **34 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, **UI/UX design intelligence**, and **computational biology**.
 
 ---
 
@@ -19,12 +19,12 @@ cd antigravity-elite-harness
 
 # 2. Install desired domain profile (full, frontend, or bio)
 # Linux / macOS:
-./install.sh --profile=frontend    # Core (14) + Frontend/Electron (9)
-./install.sh --profile=full        # Core (14) + Frontend/Electron (9) + Comp-Bio (10)
+./install.sh --profile=frontend    # Core (14) + Frontend/Electron (10)
+./install.sh --profile=full        # Core (14) + Frontend/Electron (10) + Comp-Bio (10)
 
 # Windows PowerShell:
 .\install.ps1 -Profile frontend    # Core + Frontend/Electron only
-.\install.ps1 -Profile full        # Everything (all 33 skills)
+.\install.ps1 -Profile full        # Everything (all 34 skills)
 
 # 3. Verify installation (schema audits, BOM/portability gates, and 7 runtime suites)
 npm run verify
@@ -109,7 +109,7 @@ Eliminates unplanned modifications and hallucinations by presenting clear trade-
 
 ---
 
-## 🗂️ 33 Modular Skills Inventory (4-Layer Progressive Disclosure)
+## 🗂️ 34 Modular Skills Inventory (4-Layer Progressive Disclosure)
 
 Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & ≤ 15 KB), deterministic CLI scripts (`scripts/`), domain cheat sheets (`references/`), and production starter templates (`assets/`).
 
@@ -132,7 +132,7 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`exam-study-guide-predictor`** | **Use:** Turning course slides, transcripts, and past papers into exam guides.<br/>**Do NOT use:** Cheating during live exams or general software engineering. | `extract_emphasis.py`, `enhance_scan.py`, `anki_import.py` |
 | **`elephant-goldfish-model`** | **Use:** Brainstorming specs with context (Elephant) and running fresh-context multi-reviewer design reviews & drift checks (Goldfish).<br/>**Do NOT use:** Trivial 1–3 file fixes or final git diff reviews (`diff-reviewer`). | `check_egm_spec.py`, 10 Goldfish agents, 5 doc standards |
 
-### Frontend, Electron Desktop & Browser QA (9 Skills — `--profile=frontend` / `full`)
+### Frontend, Electron Desktop & Browser QA (10 Skills — `--profile=frontend` / `full`)
 
 | Skill | Explicit Trigger Boundary | Included Tools / Assets |
 | :--- | :--- | :--- |
@@ -145,6 +145,7 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`ghost-qa`** | **Use:** Multi-viewport Playwright QA (`375px`/`768px`/`1440px`).<br/>**Do NOT use:** Unauthorized third-party production sites. | `check_responsive_css.py`, 8-trap matrix |
 | **`tailwind-design-system`** | **Use:** Tailwind token architecture, CVA variants, dark mode.<br/>**Do NOT use:** Non-Tailwind native apps or backend services. | `audit_tailwind_tokens.py`, `tokens.tailwind.css` |
 | **`ui-ux-pro-max`** | **Use:** Searchable UI/UX intelligence (80 styles, 194 palettes, 74 font pairings, 141 UX rules).<br/>**Do NOT use:** Pure backend logic or non-visual CLI scripts. | `search.py`, 80+ design CSVs |
+| **`antislop`** | **Use:** Anti-slop filter for UI craft, WCAG contrast, mobile layout, copywriting, and pixel QA (`during` / `after`).<br/>**Do NOT use:** Backend APIs, database schemas, or computational biology. | `contrast-check.py`, 10 pixel QA scripts, WCAG/CWV refs |
 
 ### Computational Biology & Scientific Reasoning (10 Skills — `--profile=bio` / `full`)
 
@@ -171,7 +172,7 @@ We test our harness with the same rigor we expect from agent-generated code.
 | :--- | :--- | :---: | :---: | :---: |
 | **`scripts/validate.js`** | Manifest schema, rule budgets, BOM-free JSONs, portability, supply chain | 100% | **17/17 Passed** | ✅ Pass |
 | **`tests/run-audit.cjs`** | Memory bank, Beads DAG, AST security, trace analyzer, all domain CLIs | 100% | **7/7 Suites Passed** | ✅ Pass |
-| **`scripts/validate_skills.py`** | 4-layer structure, lines ≤ 350, negative trigger bounds | 100% | **33/33 Skills Passed** | ✅ Pass |
+| **`scripts/validate_skills.py`** | 4-layer structure, lines ≤ 350, negative trigger bounds | 100% | **34/34 Skills Passed** | ✅ Pass |
 | **Golden Prompt Evals** | Negative trigger non-firing, TDD compliance, secret denial | ≥ 95% | **100% Pass Rate** | ✅ Pass |
 
 ---
@@ -201,6 +202,7 @@ This harness synthesizes foundational principles from the broader AI engineering
 * **[My AI Coding Workflow (`vaibhav-space/my-ai-coding-workflow`)](https://github.com/vaibhav-space/my-ai-coding-workflow)** — Diff-sized lifecycle routing (`Spike`/`Bounded`/`Architectural`), fresh-context `Critical Plan Review`, untracked/post-compaction diff audit rules, interactive HTML plan template, and worktree-aware `pre-commit` hook.
 * **[i-have-adhd (`ayghri/i-have-adhd`)](https://github.com/ayghri/i-have-adhd)** — Persistent ADHD-friendly output shaping (`/i-have-adhd`), pre-send linter, and action-first response templates.
 * **[Elephant-Goldfish Model (`google/elephant-goldfish-model`)](https://github.com/google/elephant-goldfish-model)** — Context-rich specification drafting (Elephant) paired with fresh-context subagent design reviewers and drift reports (Goldfish).
+* **[Anti-Slop (`miqdadbadjuber/anti-slop`)](https://github.com/miqdadbadjuber/anti-slop)** — Purpose-tested UI/copy/code filter, WCAG contrast checker, mobile layout rules, and pixel-level QA scripts.
 
 ---
 

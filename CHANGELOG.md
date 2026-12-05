@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.8.0] - 2026-12-05
+### Added
+- **`antislop` 4-Layer Frontend Skill (from `miqdadbadjuber/anti-slop`, MIT):** Consolidates all 7 anti-slop modules (`antislop`, `antislop-ui`, `antislop-human`, `antislop-layoutmobile`, `antislop-copywriting`, `antislop-code`, `antislop-pixel`), WCAG/CWV references, `scripts/contrast-check.py`, `scripts/pixel/*`, and `antislop_audit.template.md`.
+- **Verification Coverage:** Added `contrast-check.py --selftest` check to `tests/run-audit.cjs` (34/34 skills passing 4-layer CI gates).
+
 ## [1.7.0] - 2026-12-05
 ### Added
 - **`elephant-goldfish-model` 4-Layer Core Skill (from `google/elephant-goldfish-model`, Apache-2.0):** Integrates the Elephant-Goldfish workflow (`brainstorm`, `draft`, `review`, `review-loop`, `resolve`, `drift-report`, `lite`, `bootstrap`), all 10 fresh-context Goldfish reviewer prompts (`references/agents/`), 5 document standards (`references/standards/`), `scripts/check_egm_spec.py`, and `assets/concepts_brief.template.md`.
