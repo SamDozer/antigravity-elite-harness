@@ -16,6 +16,10 @@
       "command": "npx",
       "args": ["-y", "context-mode", "server"]
     },
+    "serena": {
+      "command": "serena",
+      "args": ["start-mcp-server", "--open-web-dashboard", "False"]
+    },
     "notebooklm": {
       "command": "python",
       "args": ["-m", "notebooklm_mcp"]
