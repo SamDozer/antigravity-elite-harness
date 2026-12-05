@@ -143,3 +143,7 @@ Read `copy.md`, `copy-voice.md`, `system.md`, `layout-v4.md` and `sections.md` i
 ## Detailed Reference
 
 For complete rules, options, and schemas, read `references/guide.md`.
+
+## Brand Reference Systems
+
+For a real brand design system to copy (Linear, Stripe, Vercel, Apple, and more), read `references/design-md/INDEX.md`, then load only the one matching `references/design-md/<brand>.md`.
