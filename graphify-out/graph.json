@@ -1,8 +1,8 @@
 {
   "project": "antigravity-elite-harness",
-  "timestamp": "2026-12-05T01:24:47.777Z",
-  "total_nodes": 496,
-  "total_edges": 80,
+  "timestamp": "2026-12-05T01:30:42.652Z",
+  "total_nodes": 523,
+  "total_edges": 82,
   "communities": [
     "Quality & CI/CD",
     "Observability & Rules",
@@ -18,11 +18,11 @@
   "god_nodes": [
     {
       "id": "tests/run-audit.cjs",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "scripts/validate_skills.py",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "tasks/beads-tracker.cjs",
@@ -3513,6 +3513,195 @@
       "community": "Skills: Frontend",
       "path": "skills/frontend/ui-ux-pro-max/scripts/__pycache__/reasoning_contract.cpython-314.pyc",
       "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/assets/concepts_brief.template.md",
+      "label": "concepts_brief.template.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/assets/concepts_brief.template.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/bootstrap_orchestrator.md",
+      "label": "bootstrap_orchestrator.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/bootstrap_orchestrator.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/codebase_details.md",
+      "label": "codebase_details.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/codebase_details.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/comprehension.md",
+      "label": "comprehension.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/comprehension.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/design_critic.md",
+      "label": "design_critic.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/design_critic.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/implementation_readiness.md",
+      "label": "implementation_readiness.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/implementation_readiness.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/inventive_catalyst.md",
+      "label": "inventive_catalyst.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/inventive_catalyst.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/structural.md",
+      "label": "structural.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/structural.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/style.md",
+      "label": "style.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/style.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/synthesizer.md",
+      "label": "synthesizer.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/synthesizer.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/agents/zoom_out.md",
+      "label": "zoom_out.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/agents/zoom_out.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/execution_instructions.md",
+      "label": "execution_instructions.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/execution_instructions.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/standards/feature-spec-standard.md",
+      "label": "feature-spec-standard.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/standards/feature-spec-standard.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/standards/heilmeier-standard.md",
+      "label": "heilmeier-standard.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/standards/heilmeier-standard.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/standards/implementation-readiness-standard.md",
+      "label": "implementation-readiness-standard.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/standards/implementation-readiness-standard.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/standards/re-implementation-standard.md",
+      "label": "re-implementation-standard.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/standards/re-implementation-standard.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/standards/zoom-out-standard.md",
+      "label": "zoom-out-standard.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/standards/zoom-out-standard.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-bootstrap.md",
+      "label": "egm-bootstrap.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-bootstrap.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-brainstorm.md",
+      "label": "egm-brainstorm.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-brainstorm.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-draft.md",
+      "label": "egm-draft.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-draft.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-drift-report.md",
+      "label": "egm-drift-report.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-drift-report.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-lite.md",
+      "label": "egm-lite.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-lite.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-resolve.md",
+      "label": "egm-resolve.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-resolve.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-review-loop.md",
+      "label": "egm-review-loop.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-review-loop.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/references/workflows/egm-review.md",
+      "label": "egm-review.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/references/workflows/egm-review.md",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/scripts/check_egm_spec.py",
+      "label": "check_egm_spec.py",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/scripts/check_egm_spec.py",
+      "size": 10
+    },
+    {
+      "id": "skills/core/elephant-goldfish-model/SKILL.md",
+      "label": "SKILL.md",
+      "community": "Skills: Core",
+      "path": "skills/core/elephant-goldfish-model/SKILL.md",
+      "size": 15
     }
   ],
   "edges": [
@@ -3914,6 +4103,16 @@
     {
       "source": "tests/run-audit.cjs",
       "target": "skills/core/i-have-adhd/SKILL.md",
+      "label": "audits"
+    },
+    {
+      "source": "scripts/validate_skills.py",
+      "target": "skills/core/elephant-goldfish-model/SKILL.md",
+      "label": "validates"
+    },
+    {
+      "source": "tests/run-audit.cjs",
+      "target": "skills/core/elephant-goldfish-model/SKILL.md",
       "label": "audits"
     }
   ]

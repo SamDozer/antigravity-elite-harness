@@ -249,6 +249,12 @@ runCheck('AAS Skills: Loop Fingerprint, Evidence Audit, Fault Schedule, Orchestr
   const uixScript = path.join(repoRoot, 'skills', 'frontend', 'ui-ux-pro-max', 'scripts', 'search.py');
   const uixOut = execSync(`${pythonCmd} "${uixScript}" "saas dashboard" --domain style`, { encoding: 'utf8' });
   if (!uixOut || uixOut.trim().length < 20) throw new Error('ui-ux-pro-max search.py returned empty output');
+
+  // 7l. elephant-goldfish-model spec validator
+  const egmScript = path.join(repoRoot, 'skills', 'core', 'elephant-goldfish-model', 'scripts', 'check_egm_spec.py');
+  const egmAsset = path.join(repoRoot, 'skills', 'core', 'elephant-goldfish-model', 'assets', 'concepts_brief.template.md');
+  const egmOut = execSync(`${pythonCmd} "${egmScript}" --spec "${egmAsset}"`, { encoding: 'utf8' });
+  if (!egmOut.includes('[PASS]')) throw new Error(`check_egm_spec.py failed: ${egmOut}`);
 });
 
 console.log('\n====================================================');

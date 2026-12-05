@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/SamDozer/antigravity-elite-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/SamDozer/antigravity-elite-harness/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.6.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
+[![Release](https://img.shields.io/badge/Release-v1.7.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
 [![Verification](https://img.shields.io/badge/Verification-100%25%20Passing-brightgreen.svg)](#-runtime-verification--eval-scores)
 [![Context Budget](https://img.shields.io/badge/Core%20Rule-%3C1k%20Tokens-success.svg)](rules/global-core.md)
 
-A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **32 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, **UI/UX design intelligence**, and **computational biology**.
+A production-grade autonomous engineering harness for Google Antigravity and AI coding workflows. It pairs an ultra-lean operational core (< 1,000 tokens) with **33 modular 4-layer skills**, a cross-session TF-IDF memory bank, a context-resilient Beads task DAG, and 3-tier security defense spanning **fullstack/Electron apps**, **GUI-to-CLI automation**, **Scrapling web extraction**, **UI/UX design intelligence**, and **computational biology**.
 
 ---
 
@@ -19,12 +19,12 @@ cd antigravity-elite-harness
 
 # 2. Install desired domain profile (full, frontend, or bio)
 # Linux / macOS:
-./install.sh --profile=frontend    # Core (13) + Frontend/Electron (9)
-./install.sh --profile=full        # Core (13) + Frontend/Electron (9) + Comp-Bio (10)
+./install.sh --profile=frontend    # Core (14) + Frontend/Electron (9)
+./install.sh --profile=full        # Core (14) + Frontend/Electron (9) + Comp-Bio (10)
 
 # Windows PowerShell:
 .\install.ps1 -Profile frontend    # Core + Frontend/Electron only
-.\install.ps1 -Profile full        # Everything (all 32 skills)
+.\install.ps1 -Profile full        # Everything (all 33 skills)
 
 # 3. Verify installation (schema audits, BOM/portability gates, and 7 runtime suites)
 npm run verify
@@ -109,11 +109,11 @@ Eliminates unplanned modifications and hallucinations by presenting clear trade-
 
 ---
 
-## 🗂️ 32 Modular Skills Inventory (4-Layer Progressive Disclosure)
+## 🗂️ 33 Modular Skills Inventory (4-Layer Progressive Disclosure)
 
 Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & ≤ 15 KB), deterministic CLI scripts (`scripts/`), domain cheat sheets (`references/`), and production starter templates (`assets/`).
 
-### Core Agent Engineering, Discovery, Docs & Study (13 Skills — Included in All Profiles)
+### Core Agent Engineering, Discovery, Docs & Study (14 Skills — Included in All Profiles)
 
 | Skill | Explicit Trigger Boundary | Included Tools / Assets |
 | :--- | :--- | :--- |
@@ -130,6 +130,7 @@ Every skill maintains a lean operational contract (`SKILL.md` ≤ 350 lines & �
 | **`documentation-writer`** | **Use:** Authoring Tutorials, How-tos, References, and Explanations (Diátaxis).<br/>**Do NOT use:** Inline code comments only or UI components. | `check_diataxis_doc.py`, `howto.template.md` |
 | **`anki`** | **Use:** Creating atomic spaced-repetition flashcards via AnkiConnect.<br/>**Do NOT use:** Full exam study guides or general code docs. | `create_card.py`, `list_cards.py` |
 | **`exam-study-guide-predictor`** | **Use:** Turning course slides, transcripts, and past papers into exam guides.<br/>**Do NOT use:** Cheating during live exams or general software engineering. | `extract_emphasis.py`, `enhance_scan.py`, `anki_import.py` |
+| **`elephant-goldfish-model`** | **Use:** Brainstorming specs with context (Elephant) and running fresh-context multi-reviewer design reviews & drift checks (Goldfish).<br/>**Do NOT use:** Trivial 1–3 file fixes or final git diff reviews (`diff-reviewer`). | `check_egm_spec.py`, 10 Goldfish agents, 5 doc standards |
 
 ### Frontend, Electron Desktop & Browser QA (9 Skills — `--profile=frontend` / `full`)
 
@@ -170,7 +171,7 @@ We test our harness with the same rigor we expect from agent-generated code.
 | :--- | :--- | :---: | :---: | :---: |
 | **`scripts/validate.js`** | Manifest schema, rule budgets, BOM-free JSONs, portability, supply chain | 100% | **17/17 Passed** | ✅ Pass |
 | **`tests/run-audit.cjs`** | Memory bank, Beads DAG, AST security, trace analyzer, all domain CLIs | 100% | **7/7 Suites Passed** | ✅ Pass |
-| **`scripts/validate_skills.py`** | 4-layer structure, lines ≤ 350, negative trigger bounds | 100% | **32/32 Skills Passed** | ✅ Pass |
+| **`scripts/validate_skills.py`** | 4-layer structure, lines ≤ 350, negative trigger bounds | 100% | **33/33 Skills Passed** | ✅ Pass |
 | **Golden Prompt Evals** | Negative trigger non-firing, TDD compliance, secret denial | ≥ 95% | **100% Pass Rate** | ✅ Pass |
 
 ---
@@ -199,6 +200,7 @@ This harness synthesizes foundational principles from the broader AI engineering
 * **[Scrapling (`D4Vinci/Scrapling`)](https://github.com/D4Vinci/Scrapling)** — Adaptive web scraping, `--ai-targeted` prompt-injection filtering, stealth/JS fetchers, and concurrent spiders.
 * **[My AI Coding Workflow (`vaibhav-space/my-ai-coding-workflow`)](https://github.com/vaibhav-space/my-ai-coding-workflow)** — Diff-sized lifecycle routing (`Spike`/`Bounded`/`Architectural`), fresh-context `Critical Plan Review`, untracked/post-compaction diff audit rules, interactive HTML plan template, and worktree-aware `pre-commit` hook.
 * **[i-have-adhd (`ayghri/i-have-adhd`)](https://github.com/ayghri/i-have-adhd)** — Persistent ADHD-friendly output shaping (`/i-have-adhd`), pre-send linter, and action-first response templates.
+* **[Elephant-Goldfish Model (`google/elephant-goldfish-model`)](https://github.com/google/elephant-goldfish-model)** — Context-rich specification drafting (Elephant) paired with fresh-context subagent design reviewers and drift reports (Goldfish).
 
 ---
 

@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.7.0] - 2026-12-05
+### Added
+- **`elephant-goldfish-model` 4-Layer Core Skill (from `google/elephant-goldfish-model`, Apache-2.0):** Integrates the Elephant-Goldfish workflow (`brainstorm`, `draft`, `review`, `review-loop`, `resolve`, `drift-report`, `lite`, `bootstrap`), all 10 fresh-context Goldfish reviewer prompts (`references/agents/`), 5 document standards (`references/standards/`), `scripts/check_egm_spec.py`, and `assets/concepts_brief.template.md`.
+- **Verification Coverage:** Added `check_egm_spec.py` check to `tests/run-audit.cjs` (33/33 skills passing 4-layer CI gates).
+
 ## [1.6.0] - 2026-12-05
 ### Added
 - **5 Newly Installed Local Skills Upgraded to 4-Layer Architecture (31 Total Skills):**
