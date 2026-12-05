@@ -10,7 +10,11 @@
     },
     "context7": {
       "command": "npx",
-      "args": ["-y", "context7-mcp"]
+      "args": ["-y", "@upstash/context7-mcp"]
+    },
+    "context-mode": {
+      "command": "npx",
+      "args": ["-y", "context-mode", "server"]
     },
     "notebooklm": {
       "command": "python",
