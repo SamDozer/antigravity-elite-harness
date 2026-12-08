@@ -62,8 +62,10 @@ const skillValidator = path.join(repoRoot, 'scripts', 'validate_skills.py');
 if (fs.existsSync(skillValidator)) {
   try {
     const pythonCmd = process.platform === 'win32' ? 'py -3' : 'python3';
-    execSync(`${pythonCmd} "${skillValidator}"`, { stdio: 'pipe' });
-    logPass('All 34 modular skills passed 4-layer architecture CI gates');
+    const out = execSync(`${pythonCmd} "${skillValidator}"`, { encoding: 'utf8' });
+    const m = out.match(/(\d+)\s+skills audited/);
+    const count = m ? m[1] : 'all';
+    logPass(`All ${count} modular skills passed 4-layer architecture CI gates`);
   } catch (err) {
     logFail(`Skills validation failed: ${err.message}`);
   }

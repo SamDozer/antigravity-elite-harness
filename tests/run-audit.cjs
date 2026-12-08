@@ -260,6 +260,12 @@ runCheck('AAS Skills: Loop Fingerprint, Evidence Audit, Fault Schedule, Orchestr
   const antiContrast = path.join(repoRoot, 'skills', 'frontend', 'antislop', 'scripts', 'contrast-check.py');
   const antiOut = execSync(`${pythonCmd} "${antiContrast}" "#f1f5f9" "#0b0f17"`, { encoding: 'utf8' });
   if (!antiOut.includes('PASS')) throw new Error(`contrast-check.py failed: ${antiOut}`);
+
+  // 7n. project-instructions-improver audit check
+  const piScript = path.join(repoRoot, 'skills', 'core', 'project-instructions-improver', 'scripts', 'audit_instructions_md.py');
+  const piAsset = path.join(repoRoot, 'skills', 'core', 'project-instructions-improver', 'assets', 'PROJECT_INSTRUCTIONS.template.md');
+  const piOut = execSync(`${pythonCmd} "${piScript}" --file "${piAsset}"`, { encoding: 'utf8' });
+  if (!piOut.includes('[PASS]')) throw new Error(`audit_instructions_md.py failed: ${piOut}`);
 });
 
 console.log('\n====================================================');

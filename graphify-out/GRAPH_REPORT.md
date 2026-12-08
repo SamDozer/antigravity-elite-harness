@@ -1,10 +1,10 @@
 # Knowledge Graph Architectural Report: Antigravity Elite Harness
 
-Generated at: 2026-12-05T03:32:07.214Z
+Generated at: 2026-12-08T11:05:28.279Z
 
 ## Executive Summary
-- **Total Graph Nodes:** 549
-- **Total Edges:** 84
+- **Total Graph Nodes:** 3163
+- **Total Edges:** 122
 - **Detected Functional Communities:** 10
 
 ## Functional Communities
@@ -72,7 +72,7 @@ Generated at: 2026-12-05T03:32:07.214Z
 - `skills/comp-bio/bio-orchestrator/scripts/__pycache__/inspect_biofile.cpython-314.pyc`
 - *...and 182 more*
 
-### Skills: Core (140 components)
+### Skills: Core (975 components)
 - `skills/core/architect-planner/assets/implementation_plan.template.md`
 - `skills/core/architect-planner/references/plan_rubric.md`
 - `skills/core/architect-planner/scripts/validate_plan.py`
@@ -81,9 +81,9 @@ Generated at: 2026-12-05T03:32:07.214Z
 - `skills/core/diff-reviewer/references/review_vectors.md`
 - `skills/core/diff-reviewer/scripts/review_diff.py`
 - `skills/core/diff-reviewer/scripts/__pycache__/review_diff.cpython-314.pyc`
-- *...and 132 more*
+- *...and 967 more*
 
-### Skills: Frontend (154 components)
+### Skills: Frontend (1933 components)
 - `skills/frontend/app-ui-system/assets/tokens.css`
 - `skills/frontend/app-ui-system/references/font-pairings.md`
 - `skills/frontend/app-ui-system/references/palettes.md`
@@ -92,11 +92,11 @@ Generated at: 2026-12-05T03:32:07.214Z
 - `skills/frontend/data-viz-ui/assets/colorblind_palettes.json`
 - `skills/frontend/data-viz-ui/references/dataviz_heuristics.md`
 - `skills/frontend/data-viz-ui/scripts/export_viz_helper.js`
-- *...and 146 more*
+- *...and 1925 more*
 
 ## God Nodes / Central Architectural Hubs
-- **`tests/run-audit.cjs`** (Centrality Degree: 38)
-- **`scripts/validate_skills.py`** (Centrality Degree: 34)
+- **`tests/run-audit.cjs`** (Centrality Degree: 57)
+- **`scripts/validate_skills.py`** (Centrality Degree: 53)
 - **`tasks/beads-tracker.cjs`** (Centrality Degree: 4)
 - **`hooks/pre-tool-guard.cjs`** (Centrality Degree: 3)
 - **`memory/memory-bank.cjs`** (Centrality Degree: 3)
