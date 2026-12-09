@@ -14,6 +14,10 @@ import sys
 import os
 import re
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SKILLS_DIR = os.path.join(REPO_ROOT, 'skills')
 

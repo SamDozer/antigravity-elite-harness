@@ -2,13 +2,13 @@
   "uniprot:P04637": {
     "accession": "P04637",
     "primary_gene": "TP53",
-    "organism": "Homo sapiens (Human)",
+    "organism": "Homo sapiens",
     "protein_name": "Cellular tumor antigen p53"
   },
   "uniprot:P00533": {
     "accession": "P00533",
     "primary_gene": "EGFR",
-    "organism": "Homo sapiens (Human)",
+    "organism": "Homo sapiens",
     "protein_name": "Epidermal growth factor receptor"
   },
   "pdb:1TUP": {
@@ -19,7 +19,7 @@
   },
   "doi:10.1038/nature12373": {
     "doi": "10.1038/nature12373",
-    "title": "Signatures of mutational processes in human cancer",
+    "title": "Nanometre-scale thermometry in a living cell",
     "container_title": "Nature",
     "year": 2013
   },
@@ -28,12 +28,12 @@
     "symbol": "TP53",
     "species": "homo_sapiens",
     "biotype": "protein_coding",
-    "description": "cellular tumor antigen p53",
-    "locus": "chr17:7668402-7687538"
+    "description": "tumor protein p53 [Source:HGNC Symbol;Acc:HGNC:11998]",
+    "locus": "chr17:7661779-7687546"
   },
   "pubmed:23945592": {
     "pmid": "23945592",
-    "title": "Signatures of mutational processes in human cancer",
+    "title": "Signatures of mutational processes in human cancer.",
     "journal": "Nature",
     "pubdate": "2013 Aug 22",
     "first_author": "Alexandrov LB"

@@ -9,6 +9,10 @@ import sys
 import os
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 def validate_pdb(pdb_path: str, min_plddt: float = None):
     if not os.path.exists(pdb_path):
         print(f"[FAIL] PDB file not found: {pdb_path}", file=sys.stderr)

@@ -9,6 +9,10 @@ import os
 import re
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 PATTERNS = {
     "Loading State": r"(isLoading|loading|Skeleton|Spinner|fallback=)",
     "Empty State": r"(isEmpty|empty|length\s*===?\s*0|no\s+results|NoData)",

@@ -10,6 +10,10 @@ import os
 import struct
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 def check_png_dpi(filepath: str):
     """Extracts DPI from PNG pHYs chunk if present, or reports dimensions."""
     with open(filepath, 'rb') as f:
