@@ -12,6 +12,10 @@ import urllib.request
 import urllib.error
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 CACHE_FILE = os.path.join(os.path.dirname(__file__), '..', 'assets', 'verified_identifiers_cache.json')
 
 def load_cache():

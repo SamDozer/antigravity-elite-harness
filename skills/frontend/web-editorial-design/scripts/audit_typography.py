@@ -10,6 +10,10 @@ import os
 import re
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 def audit_typography(file_path: str):
     if not os.path.exists(file_path):
         print(f"[FAIL] Target file not found: {file_path}", file=sys.stderr)

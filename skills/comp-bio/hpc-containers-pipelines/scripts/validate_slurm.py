@@ -9,6 +9,10 @@ import os
 import re
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 REQUIRED_DIRECTIVES = [
     (r"#SBATCH\s+(--job-name|-J)\b", "Job name (--job-name / -J)"),
     (r"#SBATCH\s+(--time|-t)\b", "Time limit (--time / -t)"),

@@ -9,6 +9,10 @@ import sys
 import os
 import argparse
 
+# Windows consoles default to cp1252, which cannot print the status emoji.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 def benjamini_hochberg(pvalues: list, alpha: float = 0.05):
     """Computes Benjamini-Hochberg FDR adjusted p-values and significance mask."""
     n = len(pvalues)
