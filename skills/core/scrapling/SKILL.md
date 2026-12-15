@@ -45,3 +45,15 @@ Use `assets/examples/` for copyable starters (`01_fetcher_session.py`, `02_brows
 ## Environment & Selector Verification
 
 Run `scripts/check_scrapling.py --check-env` to verify `scrapling` and `Selector` parsing in the active Python environment.
+
+
+## JSON APIs: use the Python Fetcher, not `extract`
+
+`scrapling extract` converts responses to text/Markdown and can corrupt JSON (it unescapes quotes and newlines; it also only writes `.md`, `.txt`, or `.html`). For JSON endpoints write a short script:
+
+```python
+from scrapling.fetchers import Fetcher
+data = Fetcher.get("https://api.example.com/items?q=x").json()
+```
+
+Run scripts with `py -I script.py` on Windows. URL-encode query strings (`urllib.parse.quote`); a raw `>` in a shell URL is a redirect.
