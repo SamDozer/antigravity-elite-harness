@@ -3,8 +3,8 @@
 [![CI](https://github.com/SamDozer/antigravity-elite-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/SamDozer/antigravity-elite-harness/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/Release-v1.8.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
-[![Skills](https://img.shields.io/badge/Modular%20Skills-53%20Passing-brightgreen.svg)](#-53-modular-4-layer-skills-inventory)
-[![Context Budget](https://img.shields.io/badge/Core%20Rule-3.12%20KB%20%28%3C1k%20Tokens%29-success.svg)](#-13-operational-rules-rules)
+[![Skills](https://img.shields.io/badge/Modular%20Skills-54%20Passing-brightgreen.svg)](#-54-modular-4-layer-skills-inventory)
+[![Context Budget](https://img.shields.io/badge/Core%20Rule-3.12%20KB%20%28%3C1k%20Tokens%29-success.svg)](#-15-operational-rules-rules)
 
 An open-source engineering harness that upgrades **vanilla Google Antigravity** (and AI coding agents like Claude Code, Gemini CLI, Codex, and Cursor) from a single-turn chat assistant into a **deterministic, verifiable, multi-session software & scientific engineering environment**.
 
@@ -16,7 +16,7 @@ Out of the box, vanilla AI coding agents rely on ephemeral chat memory, self-rep
 
 | Dimension | Vanilla Antigravity / Default AI Agent | Antigravity Elite Harness |
 | :--- | :--- | :--- |
-| **Always-On Context Cost** | Bloated monolithic rules burning 10k–30k tokens every turn | Single **`3.12 KB` (< 1k tokens)** default core rule (`rules/global-core.md`); **53 skills** load strictly on demand via 4-layer progressive disclosure |
+| **Always-On Context Cost** | Bloated monolithic rules burning 10k–30k tokens every turn | Single **`3.12 KB` (< 1k tokens)** default core rule (`rules/global-core.md`); **54 skills** load strictly on demand via 4-layer progressive disclosure |
 | **Task Sizing & Planning** | Jumps straight into editing 10+ files or over-plans 1-line fixes | **Diff-sized routing** (`Spike` / `Bounded` ≤ 3 files / `Architectural` > 3 files) + **Elephant-Goldfish** fresh-context subagent design reviews |
 | **Repair Loops & Debugging** | Cycles through repetitive patches without moving the real failure | **`break-ai-fix-loops`** enforces a 3-attempt budget, SHA-256 failure fingerprinting (`fingerprint.py`), negative controls, and tested rollback |
 | **Verification & Proof** | Rubber-stamps checklists and claims "tests should pass" | **Deterministic CLI scripts** + **`audit-agent-run-evidence`** + **8-vector `diff-reviewer`** inspecting untracked files and raw `git diff` after compaction |
@@ -55,21 +55,21 @@ cd antigravity-elite-harness
 
 # 2. Install your domain profile (copies hooks, engines, agents, global-core.md, and selected skills)
 # Linux / macOS:
-./install.sh --profile=frontend    # Core (26) + Frontend/UI/Electron (17)
-./install.sh --profile=bio         # Core (26) + Comp-Bio (10)
-./install.sh --profile=full        # Everything (all 53 skills)
+./install.sh --profile=frontend    # Core (27) + Frontend/UI/Electron (17)
+./install.sh --profile=bio         # Core (27) + Comp-Bio (10)
+./install.sh --profile=full        # Everything (all 54 skills)
 
 # Windows PowerShell:
 .\install.ps1 -Profile frontend    # Core + Frontend/UI/Electron (recommended for general dev)
 .\install.ps1 -Profile bio         # Core + Computational Biology
-.\install.ps1 -Profile full        # Everything (all 53 skills)
+.\install.ps1 -Profile full        # Everything (all 54 skills)
 
 # 3. Run full repository validation & runtime verification suite
 npm run verify
 ```
 
 **Installer & Runtime Options:**
-- **Lean Default Rules:** Installers deploy **only `rules/global-core.md` (`3.12 KB`)** by default. Pass `--all-rules` (`-AllRules`) to install all 13 rules.
+- **Lean Default Rules:** Installers deploy **only `rules/global-core.md` (`3.12 KB`)** by default. Pass `--all-rules` (`-AllRules`) to install all 15 rules.
 - **Preview / Rollback:** Pass `--dry-run` (`-DryRun`) to preview, or `--uninstall` (`-Uninstall`) to cleanly remove harness files and restore your latest backup.
 - **Optional Web Scraping Runtime:** `pip install "scrapling[ai]"` enables `scrapling extract --ai-targeted` and `scrapling mcp` (`scrapling install --force` installs headless browsers).
 - **Optional Worktree-Aware Git Gate:** Copy [templates/git/pre-commit](templates/git/pre-commit) to `.git/hooks/pre-commit` and set `.git/workflow-test-cmd`.
@@ -87,12 +87,12 @@ npm run verify
 | **Trace Analyzer** | [`observability/trace-analyzer.cjs`](observability/trace-analyzer.cjs) | Parses `transcript.jsonl` runs for step counts, errors, and latency bottlenecks |
 | **Local Port Guard** | [`observability/port-guard.ps1`](observability/port-guard.ps1) | Prevents port collisions across concurrent local dev servers |
 | **CI & Portability Gate** | [`scripts/validate.js`](scripts/validate.js) | Audits `plugin.json`, rule token budgets, zero unpinned runtime installs, 4-layer skills, BOM-free JSONs, and zero hardcoded personal paths |
-| **4-Layer Skill Validator** | [`scripts/validate_skills.py`](scripts/validate_skills.py) | Enforces `SKILL.md` ≤ 350 lines & ≤ 15 KB, explicit `Use when` / `Do NOT use when` triggers, and 4-layer structure across all 53 skills |
+| **4-Layer Skill Validator** | [`scripts/validate_skills.py`](scripts/validate_skills.py) | Enforces `SKILL.md` ≤ 350 lines & ≤ 15 KB, explicit `Use when` / `Do NOT use when` triggers, and 4-layer structure across all 54 skills |
 | **Knowledge Graph Builder** | [`scripts/update-graph.cjs`](scripts/update-graph.cjs) | Regenerates [`graphify-out/GRAPH_REPORT.md`](graphify-out/GRAPH_REPORT.md) and interactive visualizer |
 
 ---
 
-## 📜 13 Operational Rules (`rules/`)
+## 📜 15 Operational Rules (`rules/`)
 
 By default, only **`global-core.md`** (`3.12 KB`, < 1,000 tokens) is installed to keep per-turn context overhead minimal. Pass `--all-rules` / `-AllRules` to opt into specialized rules.
 
@@ -110,15 +110,17 @@ By default, only **`global-core.md`** (`3.12 KB`, < 1,000 tokens) is installed t
 | [`modern-frontend-design.md`](rules/modern-frontend-design.md) | `14.00 KB` | Opt-in | Dark-first tokens, purposeful motion, typography discipline, and WCAG AA accessibility |
 | [`browser-chrome-devtools-playwright.md`](rules/browser-chrome-devtools-playwright.md) | `1.38 KB` | Opt-in | Browser automation routing across Chrome DevTools and Playwright MCP tools |
 | [`local-port-allocation-guard.md`](rules/local-port-allocation-guard.md) | `3.25 KB` | Opt-in | Tracks and avoids local port collisions across projects |
-| [`last30days-search.md`](rules/last30days-search.md) | `0.86 KB` | Opt-in | Multi-source recent trend and community research routing |
+| [`last30days-search.md`](rules/last30days-search.md) | `0.96 KB` | Opt-in | Multi-source recent trend and community research routing |
+| [`reddit-digest-routing.md`](rules/reddit-digest-routing.md) | `0.46 KB` | Opt-in | Routes wide Reddit surveys to `reddit-digest` via Parallel (never `reddit.com`) |
+| [`web-research-routing.md`](rules/web-research-routing.md) | `1.14 KB` | Opt-in | Tiered web research routing: Parallel search/fetch, cached Reddit reads, Scrapling, no bot-check bypass |
 
 ---
 
-## 🗂️ 53 Modular 4-Layer Skills Inventory
+## 🗂️ 54 Modular 4-Layer Skills Inventory
 
 Every skill follows **4-layer progressive disclosure**: lean `SKILL.md` (≤ 350 lines, ≤ 15 KB, explicit `Use when` & `Do NOT use when` triggers), deterministic `scripts/`, on-demand `references/`, and copyable `assets/`.
 
-### Core Engineering, Agent Reliability, Discovery & Productivity (26 Skills — All Profiles)
+### Core Engineering, Agent Reliability, Discovery & Productivity (27 Skills — All Profiles)
 
 | Skill | Purpose | Bundled Scripts / Key Tools |
 | :--- | :--- | :--- |
@@ -146,6 +148,7 @@ Every skill follows **4-layer progressive disclosure**: lean `SKILL.md` (≤ 350
 | **`i-have-adhd`** | Action-first, numbered, zero-fluff response shaping for ADHD readers (`/i-have-adhd`) | `check_adhd_output.py` |
 | **`documentation-writer`** | Diátaxis technical writer (Tutorials, How-to Guides, Reference, Explanation) | `check_diataxis_doc.py` |
 | **`last30days`** | Multi-source research across Reddit, X, YouTube, HN, GitHub, arXiv, and news over the last 30 days | `briefing.py`, `box_chrome_login.py` |
+| **`reddit-digest`** | Wide Reddit survey across topics and subreddits (last 30 days) via Parallel's search index only, never `reddit.com` | `reddit_digest.py` |
 | **`anki`** | Atomic spaced-repetition flashcard creation and duplicate checking via AnkiConnect | `create_card.py`, `list_cards.py` |
 | **`exam-study-guide-predictor`** | Marks-driven exam study guides, emphasis extraction, scan enhancement, and evidence-weighted predictions | `extract_emphasis.py`, `enhance_scan.py`, `anki_import.py` |
 
@@ -204,8 +207,8 @@ Every skill follows **4-layer progressive disclosure**: lean `SKILL.md` (≤ 350
 
 | Suite / Gate | Scope | Result | Status |
 | :--- | :--- | :---: | :---: |
-| **`scripts/validate.js`** | `plugin.json` schema, 13 rule budgets, supply chain, 53 skills, 268 BOM-free JSONs, 0 hardcoded paths across 1,643 files | **19/19 Passed** | ✅ Pass |
-| **`scripts/validate_skills.py`** | 4-layer structure, `SKILL.md` ≤ 350 lines & ≤ 15 KB, explicit `Use when` / `Do NOT use when` | **53/53 Skills Passed** | ✅ Pass |
+| **`scripts/validate.js`** | `plugin.json` schema, 15 rule budgets, supply chain, 54 skills, 268 BOM-free JSONs, 0 hardcoded paths | **21/21 Passed** | ✅ Pass |
+| **`scripts/validate_skills.py`** | 4-layer structure, `SKILL.md` ≤ 350 lines & ≤ 15 KB, explicit `Use when` / `Do NOT use when` | **54/54 Skills Passed** | ✅ Pass |
 | **`tests/run-audit.cjs`** | Memory Bank, Beads DAG, Pre-Tool Guard, Trace Analyzer, 4-Layer Gate, Bio Tools, Core/Frontend CLIs | **7/7 Suites Passed** | ✅ Pass |
 | **GitHub Actions (`ci.yml`)** | Zero-dependency Node 20 + Python 3.11 verification gate on every push & PR | **Passing** | ✅ Pass |
 
