@@ -213,6 +213,7 @@ Every skill follows **4-layer progressive disclosure**: lean `SKILL.md` (≤ 350
 
 ## 📚 Deep Technical Documentation
 
+* [Setup Capabilities, Boundaries & Verified Self-Test Report](docs/capabilities-and-selftest.md)
 * [System Architecture & 5 Failure Modes](docs/architecture.md)
 * [Three-Tier Security Architecture](docs/security-architecture.md)
 * [Memory Bank & Beads Task DAG](docs/memory-and-beads.md)
