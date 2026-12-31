@@ -1,10 +1,10 @@
 ---
-trigger: always_on
-description: "Web research routing: Parallel search/fetch, Reddit via cached search, Scrapling for scraping, no bot-check bypass."
+trigger: model_decision
+description: "Use when choosing sources or extraction methods for web research."
 ---
 
 # Web Research Routing
-Pick the lightest tool that works:
+Prefer primary records for scientific claims. Choose the lightest available approved tool. The following are examples, subject to availability.
 1. Find: Parallel `web_search` (free, global, returns page excerpts).
 2. Reddit: Parallel `web_search` with `site:reddit.com`. To read one thread, pass its URL to Parallel `web_fetch` with `allow_live_fetch: false` (cached copy, no live hit on reddit.com). Never scrape reddit.com directly. The Reddit API only works with an app approved before 2026-10-31.
 3. Read one page: Parallel `web_fetch`.

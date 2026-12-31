@@ -1,6 +1,6 @@
 # Critical Plan Review (Adversarial Red-Teaming)
 
-Run this stage in a **fresh context or separate subagent** after `implementation_plan.md` is drafted for any `Architectural` task (> 3 files, unnamed files, or schema/API changes).
+Run this stage in a **fresh context or separate subagent** after `implementation_plan.md` is drafted for any `Architectural` task (material contract, state, release, access or scientific inference risk, regardless of file count).
 
 ## Review Directives
 1. **Read Actual Target Code & `gotchas.md`:** Never judge a plan from plan prose alone. Inspect the real files and `gotchas.md` / `memory-bank.cjs` first.

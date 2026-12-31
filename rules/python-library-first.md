@@ -1,12 +1,12 @@
 ---
-trigger: always_on
-description: "Evaluate appropriate Python libraries, SDKs, packages, and existing tools before implementing any task. Choose the best dependable solution instead of reinventing the wheel."
+trigger: model_decision
+description: "Use when choosing Python libraries or deciding whether a Python dependency is justified."
 ---
 
 # Python Library-First Evaluation Rule
 
 ## Core mandate
-Before implementing **any nontrivial task** (coding, debugging, automation, data processing, AI, images, audio, video, 3D, Blender, desktop apps, web apps, tooling, or pipelines), do a brief **Python Library Opportunity Check**. Your goal is to improve quality, correctness, speed, maintainability, and development efficiency—not to add Python dependencies everywhere.
+Evaluate existing project capabilities first. Apply this workflow only where Python is a candidate for a concrete need.
 
 ## Mandatory pre-implementation workflow
 1. **Understand the task and constraints.** Identify the desired outcome, platform, current language/framework, runtime, performance constraints, offline requirements, security/privacy expectations, licenses, and deployment environment.

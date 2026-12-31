@@ -1,5 +1,5 @@
 ---
-trigger: always_on
+trigger: model_decision
 description: "Mandatory adaptive and responsive UI standards for every website, web app, dashboard, and Electron desktop interface the agent designs or modifies."
 ---
 

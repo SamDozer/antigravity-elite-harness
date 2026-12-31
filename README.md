@@ -4,7 +4,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/Release-v1.8.0-blue.svg)](https://github.com/SamDozer/antigravity-elite-harness/releases)
 [![Skills](https://img.shields.io/badge/Modular%20Skills-54%20Passing-brightgreen.svg)](#-54-modular-4-layer-skills-inventory)
-[![Context Budget](https://img.shields.io/badge/Core%20Rule-3.12%20KB%20%28%3C1k%20Tokens%29-success.svg)](#-15-operational-rules-rules)
 
 An open-source engineering harness that upgrades **vanilla Google Antigravity** (and AI coding agents like Claude Code, Gemini CLI, Codex, and Cursor) from a single-turn chat assistant into a **deterministic, verifiable, multi-session software & scientific engineering environment**.
 
@@ -16,8 +15,8 @@ Out of the box, vanilla AI coding agents rely on ephemeral chat memory, self-rep
 
 | Dimension | Vanilla Antigravity / Default AI Agent | Antigravity Elite Harness |
 | :--- | :--- | :--- |
-| **Always-On Context Cost** | Bloated monolithic rules burning 10k–30k tokens every turn | Single **`3.12 KB` (< 1k tokens)** default core rule (`rules/global-core.md`); **54 skills** load strictly on demand via 4-layer progressive disclosure |
-| **Task Sizing & Planning** | Jumps straight into editing 10+ files or over-plans 1-line fixes | **Diff-sized routing** (`Spike` / `Bounded` ≤ 3 files / `Architectural` > 3 files) + **Elephant-Goldfish** fresh-context subagent design reviews |
+| **Always-On Context Cost** | Bloated monolithic rules burning 10k–30k tokens every turn | Single default core rule (`rules/global-core.md`); **54 skills** load strictly on demand via 4-layer progressive disclosure |
+| **Task Sizing & Planning** | Jumps straight into editing 10+ files or over-plans 1-line fixes | **Consequence-based routing** (Spike, Bounded, Architectural) + **Elephant-Goldfish** fresh-context subagent design reviews |
 | **Repair Loops & Debugging** | Cycles through repetitive patches without moving the real failure | **`break-ai-fix-loops`** enforces a 3-attempt budget, SHA-256 failure fingerprinting (`fingerprint.py`), negative controls, and tested rollback |
 | **Verification & Proof** | Rubber-stamps checklists and claims "tests should pass" | **Deterministic CLI scripts** + **`audit-agent-run-evidence`** + **8-vector `diff-reviewer`** inspecting untracked files and raw `git diff` after compaction |
 | **Cross-Session Memory** | Forgets bug root-causes, API quirks, and architecture next session | Zero-API local **TF-IDF Memory Bank** (`memory-bank.cjs`) synced with `gotchas.md` + `project-instructions-improver` drift reconciliation |
@@ -31,16 +30,16 @@ Out of the box, vanilla AI coding agents rely on ephemeral chat memory, self-rep
 
 ```mermaid
 flowchart LR
-    Goal([User Goal]) --> Route{Diff-Sized Route}
-    Route -->|Spike| Probe[1 Read-Only Probe -> Answer]
-    Route -->|Bounded <= 3 files| TDD[Strict TDD Loop]
-    Route -->|Architectural > 3 files| Plan[Architect Planner / EGM Draft]
+    Goal([User Goal]) --> Route{Risk and scope}
+    Route -->|Spike| Probe[Read-only evidence]
+    Route -->|Bounded| TDD[Targeted tests and implementation]
+    Route -->|Architectural| Plan[Architect Planner / EGM Draft]
     Plan --> RedTeam[Fresh-Context Goldfish /<br/>Critical Plan Review]
-    RedTeam --> Gate{User Sign-Off}
-    Gate -- Approved --> TDD
+    RedTeam --> Gate{Authorized scope?}
+    Gate -- Yes --> TDD
     TDD --> Review[8-Vector Diff Reviewer<br/>+ Untracked Files]
     Review --> Verify[Runtime Verification<br/>Concrete CLI Evidence]
-    Verify --> MemSync[Memory Bank Sync &<br/>Beads DAG Close]
+    Verify --> MemSync[Update authorized records if needed]
     MemSync --> Done([Verified Deliverable])
 ```
 
@@ -69,7 +68,7 @@ npm run verify
 ```
 
 **Installer & Runtime Options:**
-- **Lean Default Rules:** Installers deploy **only `rules/global-core.md` (`3.12 KB`)** by default. Pass `--all-rules` (`-AllRules`) to install all 15 rules.
+- **Lean Default Rules:** Installers deploy **only `rules/global-core.md`** by default. Pass `--all-rules` (`-AllRules`) to install all 15 rules.
 - **Preview / Rollback:** Pass `--dry-run` (`-DryRun`) to preview, or `--uninstall` (`-Uninstall`) to cleanly remove harness files and restore your latest backup.
 - **Optional Web Scraping Runtime:** `pip install "scrapling[ai]"` enables `scrapling extract --ai-targeted` and `scrapling mcp` (`scrapling install --force` installs headless browsers).
 - **Optional Worktree-Aware Git Gate:** Copy [templates/git/pre-commit](templates/git/pre-commit) to `.git/hooks/pre-commit` and set `.git/workflow-test-cmd`.
@@ -94,25 +93,25 @@ npm run verify
 
 ## 📜 15 Operational Rules (`rules/`)
 
-By default, only **`global-core.md`** (`3.12 KB`, < 1,000 tokens) is installed to keep per-turn context overhead minimal. Pass `--all-rules` / `-AllRules` to opt into specialized rules.
+By default, only **`global-core.md`** is installed to keep per-turn context overhead minimal. Pass `--all-rules` / `-AllRules` to opt into specialized rules.
 
-| Rule File | Size | Install Mode | What It Enforces |
-| :--- | :---: | :---: | :--- |
-| [`global-core.md`](rules/global-core.md) | `3.12 KB` | **Default** | Bias to action, runtime verification, 4-layer skills, RBAB, memory/Beads, Scrapling scraping, and `Spike`/`Bounded`/`Architectural` routing |
-| [`GEMINI.md`](rules/GEMINI.md) | `5.26 KB` | Opt-in | Extended global engineering guidelines (4-angle simplification, deterministic math, 3-tier security, single-axis dataviz) |
-| [`ponytail.md`](rules/ponytail.md) | `3.99 KB` | Opt-in | Lazy Senior Dev mode — YAGNI, deletion beats addition, shortest complete diff |
-| [`superpowers-methodology.md`](rules/superpowers-methodology.md) | `3.63 KB` | Opt-in | Strict TDD (`Red -> Green -> Refactor`), skill-first protocol, and root-cause debugging |
-| [`universal-quality-gate.md`](rules/universal-quality-gate.md) | `8.97 KB` | Opt-in | Independent QA authority, severity classification, and evidence-backed verdicts |
-| [`goal-sloc-debloat.md`](rules/goal-sloc-debloat.md) | `3.19 KB` | Opt-in | Aggressive SLOC debloating and anti-over-engineering guardrails |
-| [`python-library-first.md`](rules/python-library-first.md) | `5.27 KB` | Opt-in | Evaluates mature Python/stdlib libraries before writing custom code from scratch |
-| [`electron-first.md`](rules/electron-first.md) | `2.99 KB` | Opt-in | Electron-first desktop architecture (`contextIsolation: true`, preload IPC, `.exe` packaging) |
-| [`adaptive-responsive-ui.md`](rules/adaptive-responsive-ui.md) | `9.05 KB` | Opt-in | Responsive layouts across 320px–1920px viewports, Electron window resizing, and 200% zoom |
-| [`modern-frontend-design.md`](rules/modern-frontend-design.md) | `14.00 KB` | Opt-in | Dark-first tokens, purposeful motion, typography discipline, and WCAG AA accessibility |
-| [`browser-chrome-devtools-playwright.md`](rules/browser-chrome-devtools-playwright.md) | `1.38 KB` | Opt-in | Browser automation routing across Chrome DevTools and Playwright MCP tools |
-| [`local-port-allocation-guard.md`](rules/local-port-allocation-guard.md) | `3.25 KB` | Opt-in | Tracks and avoids local port collisions across projects |
-| [`last30days-search.md`](rules/last30days-search.md) | `0.96 KB` | Opt-in | Multi-source recent trend and community research routing |
-| [`reddit-digest-routing.md`](rules/reddit-digest-routing.md) | `0.46 KB` | Opt-in | Routes wide Reddit surveys to `reddit-digest` via Parallel (never `reddit.com`) |
-| [`web-research-routing.md`](rules/web-research-routing.md) | `1.14 KB` | Opt-in | Tiered web research routing: Parallel search/fetch, cached Reddit reads, Scrapling, no bot-check bypass |
+| Rule File | Install Mode | What It Enforces |
+| :--- | :---: | :--- |
+| [`global-core.md`](rules/global-core.md) | **Default** | Software checks, statistical validity, scientific interpretation and `Spike`/`Bounded`/`Architectural` routing |
+| [`GEMINI.md`](rules/GEMINI.md) | Opt-in | Extended global engineering guidelines (4-angle simplification, deterministic math, 3-tier security, single-axis dataviz) |
+| [`ponytail.md`](rules/ponytail.md) | Opt-in | Lazy Senior Dev mode — YAGNI, deletion beats addition, shortest complete diff |
+| [`superpowers-methodology.md`](rules/superpowers-methodology.md) | Opt-in | Scoped planning, regression tests and root-cause debugging |
+| [`universal-quality-gate.md`](rules/universal-quality-gate.md) | Opt-in | Independent QA authority, severity classification, and evidence-backed verdicts |
+| [`goal-sloc-debloat.md`](rules/goal-sloc-debloat.md) | Opt-in | Scoped SLOC reduction and anti-over-engineering guardrails |
+| [`python-library-first.md`](rules/python-library-first.md) | Opt-in | Evaluates mature Python/stdlib libraries before writing custom code from scratch |
+| [`electron-first.md`](rules/electron-first.md) | Opt-in | Electron-specific desktop architecture (`contextIsolation: true`, preload IPC, `.exe` packaging) |
+| [`adaptive-responsive-ui.md`](rules/adaptive-responsive-ui.md) | Opt-in | Responsive layouts across 320px–1920px viewports, Electron window resizing, and 200% zoom |
+| [`modern-frontend-design.md`](rules/modern-frontend-design.md) | Opt-in | Dark-first tokens, purposeful motion, typography discipline, and WCAG AA accessibility |
+| [`browser-chrome-devtools-playwright.md`](rules/browser-chrome-devtools-playwright.md) | Opt-in | Browser automation routing across Chrome DevTools and Playwright MCP tools |
+| [`local-port-allocation-guard.md`](rules/local-port-allocation-guard.md) | Opt-in | Tracks and avoids local port collisions across projects |
+| [`last30days-search.md`](rules/last30days-search.md) | Opt-in | Multi-source recent trend and community research routing |
+| [`reddit-digest-routing.md`](rules/reddit-digest-routing.md) | Opt-in | Routes wide Reddit surveys to `reddit-digest` via Parallel (never `reddit.com`) |
+| [`web-research-routing.md`](rules/web-research-routing.md) | Opt-in | Tiered web research routing: Parallel search/fetch, cached Reddit reads, Scrapling, no bot-check bypass |
 
 ---
 
