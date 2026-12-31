@@ -10,6 +10,10 @@ An open-source engineering harness that upgrades **vanilla Google Antigravity** 
 
 ---
 
+**[Visual walkthrough · From a request to verified work](docs/harness-walkthrough.md)**
+
+Follow a real example through rule selection, skill loading, independent review and the next session. The guide separates shipped behavior from the proposed risk-based workflow.
+
 ## 🚀 How This Improves Vanilla Antigravity & AI Agents
 
 Out of the box, vanilla AI coding agents rely on ephemeral chat memory, self-reported "tests should pass" prose, bloated system prompts, and unguarded shell calls. This harness fixes those structural failure modes with deterministic local tooling and progressive disclosure:
