@@ -38,7 +38,7 @@ Decompose ambitious system requirements into robust, minimal, and dependency-map
   ```bash
   python skills/core/architect-planner/scripts/validate_plan.py --plan implementation_plan.md
   ```
-- For `Architectural` tasks (> 3 files, unnamed files, or schema/API changes), run a **Critical Plan Review** (`references/critical_plan_review.md`) in a **fresh context or separate subagent** to red-team assumptions against actual target code and `gotchas.md`.
+- For `Architectural` tasks (material contract, state, release, access or scientific inference risk, regardless of file count), run a **Critical Plan Review** (`references/critical_plan_review.md`) in a **fresh context or separate subagent** to red-team assumptions against actual target code and `gotchas.md`.
 
 ## Hard Constraints
 - No task may depend on an unverified or cyclic dependency.

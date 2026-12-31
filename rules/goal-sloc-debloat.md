@@ -1,7 +1,12 @@
+---
+trigger: model_decision
+description: "Use when specifically asked to simplify code or reduce source size."
+---
+
 # Global Rule — Aggressive Code Debloating & Goal-SLOC Protocol (maxim-saplin/goal-sloc)
 
 ## Core Mandate
-Source Lines of Code (SLOC) and structural compactness are primary engineering constraints. You MUST actively resist code expansion, proactively de-bloat existing files, and write the minimal code necessary to solve the problem reliably, cleanly, and maintainably.
+Preserve correctness, clarity, validation, tests and scientific traceability. Use line counts only as a secondary measure. Limit cleanup to the requested scope.
 
 ---
 

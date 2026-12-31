@@ -1,5 +1,7 @@
 # Global Engineering & Operational Guidelines (Synthesized from Anthropic & 4,500hr Production Experience)
 
+Use global-core.md for task classification and evidence. These extensions apply within the selected scope. Skip writes during read-only work. Use memory and task tracking only when available and appropriate to the work.
+
 ## 1. Bias to Action & Autonomy
 - **Reversible Work is Cheap:** For actions that are reversible (creating files, exploring code, writing implementations, refactoring, running local tests, fixing obvious bugs), proceed autonomously without asking "Shall I...?" or "Want me to...?".
 - **Halt Only for Irreversible Actions:** Reserve confirmation prompts strictly for destructive actions (permanent bulk deletions, pushing to production, external publishing, or fundamental ambiguous scope shifts).
@@ -25,11 +27,11 @@ When writing or refactoring code, evaluate against four distinct dimensions:
 
 ## 5. Intelligent Persistent Memory & Repository Gotchas
 - **Check Existing Memory First:** Query the cross-session memory bank (`node ~/.gemini/config/memory/memory-bank.cjs recall --query "<context>"`) and check `gotchas.md` in the project root before beginning architecture or debugging.
-- **Capture Resolved Gotchas:** Whenever an undocumented API limitation, insidious bug root-cause, or key architectural decision is resolved, record it immediately via `node ~/.gemini/config/memory/memory-bank.cjs record --project <name> --category <cat> --title <title> --content <desc>`.
+- **Capture Resolved Gotchas:** For authorized implementation work using the memory bank, when an undocumented API limitation, insidious bug root-cause, or key architectural decision is resolved, record it immediately via `node ~/.gemini/config/memory/memory-bank.cjs record --project <name> --category <cat> --title <title> --content <desc>`.
 - **Sync Gotchas Documentation:** Use `node memory-bank.cjs sync-gotchas` to synchronize between the structured memory store and human-readable `gotchas.md`.
 
 ## 6. Durable Task Management (Beads DAG Pattern)
-- For non-trivial tasks spanning multiple steps or subagents, initialize a dependency-directed task graph via `node ~/.gemini/config/tasks/beads-tracker.cjs init`.
+- For authorized long-running tasks with dependencies and an available tracker, initialize a dependency-directed task graph via `node ~/.gemini/config/tasks/beads-tracker.cjs init`.
 - Keep task state durable against context window compaction. Only close tasks when concrete runtime verification evidence is demonstrated.
 
 ## 7. Role-Based Agent Boundaries (RBAB)
@@ -47,7 +49,7 @@ When writing or refactoring code, evaluate against four distinct dimensions:
 ## 9. Deterministic Data Visualization
 - **Single-Axis Rule:** Never generate dual-axis charts (two Y-scales). Split into two stacked charts or small multiples instead.
 - **Calculated Color Contrast:** All data marks must meet at least 3:1 contrast against surfaces. Categorical colors lock to entities, never to changing sorted ranks.
-- **Mandatory Interactivity:** Provide hover tooltips and clear direct labels rather than cluttering charts with numbers on every mark.
+- **Match the medium.** Prefer direct labels and self-contained legends for static papers. Add accessible interaction where it helps exploration in dashboards.
 
 ## 10. Concise, Direct Delivery
 - **Lead with the Answer:** Put conclusions, direct answers, and deliverables first.
