@@ -47,7 +47,7 @@ flowchart LR
    * Asserts every operational rule in `rules/` stays under the 15.0 KB budget limit.
    * Verifies zero unpinned network runtime downloads inside hook scripts.
 2. **4-Layer Skill Architecture Gate (`scripts/validate_skills.py`):**
-   * Validates all 13 skills conform to progressive disclosure: `SKILL.md` (< 350 lines), `scripts/`, `references/`, and `assets/`.
+   * Validates all 55 skills conform to progressive disclosure: `SKILL.md` (< 350 lines), `scripts/`, `references/`, and `assets/`.
    * Enforces explicit `Use when` AND `Do NOT use when` clauses in every frontmatter description.
 3. **Comprehensive Runtime Verification (`tests/run-audit.cjs`):**
    * Validates `memory-bank.cjs` record, TF-IDF recall, and stats calculations.

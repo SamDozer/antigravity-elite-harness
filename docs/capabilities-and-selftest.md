@@ -43,7 +43,7 @@ Confirmed loaded directly in the session context (`14` global rules + `1` condit
 - Reddit is explicitly excluded at the config level (`EXCLUDE_SOURCES=reddit`, `REDDIT_BROWSER_CONSENT=false`) so all Reddit lookups go exclusively through Parallel MCP.
 
 ### 4. Local Engineering & Verification Harness
-- **53 modular 4-layer skills** (Core, Frontend/UI/Electron, Computational Biology).
+- **55 modular 4-layer skills** (Core, Frontend/UI/Electron, Computational Biology).
 - **Zero-API local Memory Bank** (`memory/memory-bank.cjs`) + **Beads Task DAG** (`tasks/beads-tracker.cjs`).
 - **Pre-Tool Safety Guard** (`hooks/pre-tool-guard.cjs`) and **CI/Portability Gate** (`scripts/validate.js` + `scripts/validate_skills.py`).
 
